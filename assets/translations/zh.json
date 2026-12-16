@@ -21,6 +21,7 @@
         }
     },
     "settings": {
+        "vibration": "按键振动",
         "language": "语言",
         "theme": {
             "title": "主题",
@@ -30,6 +31,7 @@
         }
     },
     "history": {
+        "clear_confirm": "要删除全部历史记录吗？此操作无法撤销。",
         "title": "历史",
         "clear": "清除历史",
         "empty": "历史为空"
@@ -49,10 +51,17 @@
         "success": "感谢您的反馈！",
         "error": {
             "message_required": "请输入消息",
+            "wait": "请一分钟后再试",
+            "send_failed": "发送失败。请检查网络连接后重试",
             "invalid_email": "无效的电子邮件地址"
         }
     },
     "common": {
+        "privacy": "隐私政策",
+        "delete": "删除",
+        "locked": "已锁定",
+        "ad_privacy": "广告隐私选项",
+        "copied": "已复制",
         "cancel": "取消",
         "copy": "复制",
         "paste": "粘贴"
@@ -65,7 +74,6 @@
         "info": "如需支持和帮助，请使用反馈选项。",
         "choose_option": "请选择您的支持方式：",
         "purchase": "购买",
-        "watch_ad": "观看广告以支持",
         "thank_you": "感谢您的支持！",
         "ad_error": "广告无法加载，请稍后再试。",
         "akidesoft_apps": "AkideSoft 应用",
@@ -74,7 +82,6 @@
         "app_finkasa": "Finkasa",
         "app_bmi": "BMI计算器",
         "support_section": "支持",
-        "watch_ad_support": "观看广告以支持",
         "buy_coffee": "请我喝咖啡",
         "support_project": "支持项目",
         "already_supported": "您已支持该项目，感谢！"
@@ -83,5 +90,24 @@
         "new_app": "来看看我们的新应用：{name}",
         "open": "在 Play 中打开",
         "close": "关闭"
+    },
+    "themes": {
+        "title": "颜色主题",
+        "offer_title": "解锁{name}主题",
+        "offer_body": "完整观看一段短广告，即可永久解锁{name}主题。",
+        "watch": "观看广告",
+        "not_now": "暂不",
+        "unlocked": "{name}主题已解锁",
+        "not_completed": "主题未解锁：广告未看完。",
+        "green": "绿色",
+        "ocean": "海洋",
+        "sunset": "日落",
+        "violet": "紫罗兰",
+        "rose": "玫瑰"
+    },
+    "poll": {
+        "question": "下一步添加什么？来投票",
+        "other": "写下其他建议",
+        "thanks": "谢谢，已收到您的投票！"
     }
 }

@@ -15,6 +15,13 @@ class HistoryService extends ChangeNotifier {
   List<CalculationHistory> getHistory() => List.unmodifiable(_history);
 
   Future<void> addToHistory(CalculationHistory item) async {
+    // Geçmişten geri çağrılıp aynen yeniden hesaplanan işlem ikinci satır
+    // olmasın; yalnızca en üstteki kaydın zamanı yenilenir.
+    if (_history.isNotEmpty &&
+        _history.first.expression == item.expression &&
+        _history.first.result == item.result) {
+      _history.removeAt(0);
+    }
     _history.insert(0, item);
     if (_history.length > 100) {
       _history = _history.take(100).toList();

@@ -1,13 +1,16 @@
 import 'package:flutter/material.dart';
+import 'color_themes.dart';
 
 class AppTheme {
-  static ThemeData get lightTheme {
+  static ThemeData light([ColorThemeOption color = ColorThemes.free]) {
     return ThemeData(
       brightness: Brightness.light,
       useMaterial3: true,
       colorScheme: ColorScheme.light(
-        primary: Colors.green,
+        primary: color.primary,
         secondary: Colors.grey.shade200,
+        secondaryContainer: color.lightContainer,
+        onSecondaryContainer: color.onLightContainer,
         surface: Colors.white,
       ),
       textTheme: const TextTheme(
@@ -24,13 +27,16 @@ class AppTheme {
     );
   }
 
-  static ThemeData get darkTheme {
+  static ThemeData dark([ColorThemeOption color = ColorThemes.free]) {
     return ThemeData(
       brightness: Brightness.dark,
       useMaterial3: true,
       colorScheme: ColorScheme.dark(
-        primary: Colors.green,
+        primary: color.primary,
+        onPrimary: color == ColorThemes.free ? Colors.black : Colors.white,
         secondary: Colors.grey.shade800,
+        secondaryContainer: color.darkContainer,
+        onSecondaryContainer: Colors.white,
         surface: Colors.grey.shade900,
       ),
       textTheme: const TextTheme(

@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:url_launcher/url_launcher.dart';
-import '../services/ad_service.dart';
 import '../services/support_state_service.dart';
 import '../services/purchase_service.dart';
 import '../../../core/di/locator.dart';
@@ -16,12 +15,10 @@ class _AppItem {
 }
 
 class SupportDialog extends StatefulWidget {
-  final AdService adService;
   final VoidCallback? onSupportSuccess;
 
   const SupportDialog({
     super.key,
-    required this.adService,
     this.onSupportSuccess,
   });
 
@@ -30,7 +27,6 @@ class SupportDialog extends StatefulWidget {
 }
 
 class _SupportDialogState extends State<SupportDialog> {
-  bool _isLoading = false;
   bool _isPurchasing = false;
 
   static const _akideSoftDeveloperUrl =
@@ -40,48 +36,15 @@ class _SupportDialogState extends State<SupportDialog> {
       'https://play.google.com/store/apps/details?id=com.rafethokka.stories_and_tales';
 
   static List<_AppItem> _getApps() => [
-    _AppItem('📖', 'support.app_stories'.tr(), _storiesAppUrl),
-    _AppItem('📱', 'support.other_apps'.tr(), _akideSoftDeveloperUrl),
-  ];
+        _AppItem('📖', 'support.app_stories'.tr(), _storiesAppUrl),
+        _AppItem('📱', 'support.other_apps'.tr(), _akideSoftDeveloperUrl),
+      ];
 
   Future<void> _launchUrl(String? url) async {
     if (url == null || url.isEmpty) return;
     final uri = Uri.parse(url);
     if (await canLaunchUrl(uri)) {
       await launchUrl(uri, mode: LaunchMode.externalApplication);
-    }
-  }
-
-  Future<void> _onWatchAdTap() async {
-    setState(() => _isLoading = true);
-
-    // Reklam pencere açılınca değil, kullanıcı isteyince yüklenir.
-    await widget.adService
-        .loadRewardedAd()
-        .timeout(const Duration(seconds: 10), onTimeout: () => false);
-    if (!mounted) return;
-
-    final shown = await widget.adService.showRewardedAd(
-      onRewarded: () {
-        if (mounted) {
-          ScaffoldMessenger.of(context).showSnackBar(
-            SnackBar(content: Text('support.thank_you'.tr())),
-          );
-          Navigator.pop(context);
-        }
-      },
-      onError: (msg) {
-        if (mounted) {
-          ScaffoldMessenger.of(context).showSnackBar(
-            SnackBar(content: Text('support.ad_error'.tr())),
-          );
-        }
-      },
-    );
-
-    if (mounted) {
-      setState(() => _isLoading = false);
-      if (!shown) Navigator.pop(context);
     }
   }
 
@@ -142,7 +105,8 @@ class _SupportDialogState extends State<SupportDialog> {
             ..._getApps().map((app) => ListTile(
                   dense: true,
                   contentPadding: EdgeInsets.zero,
-                  leading: Text(app.emoji, style: const TextStyle(fontSize: 20)),
+                  leading:
+                      Text(app.emoji, style: const TextStyle(fontSize: 20)),
                   title: Text(app.title),
                   trailing: const Icon(Icons.open_in_new, size: 16),
                   onTap: () => _launchUrl(app.storeUrl),
@@ -156,7 +120,7 @@ class _SupportDialogState extends State<SupportDialog> {
               ),
             ),
             const SizedBox(height: 8),
-            if (_isLoading || _isPurchasing)
+            if (_isPurchasing)
               const Center(
                 child: Padding(
                   padding: EdgeInsets.all(16),
@@ -164,23 +128,6 @@ class _SupportDialogState extends State<SupportDialog> {
                 ),
               )
             else ...[
-              InkWell(
-                onTap: (_isLoading || _isPurchasing) ? null : _onWatchAdTap,
-                borderRadius: BorderRadius.circular(8),
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(vertical: 6),
-                  child: Row(
-                    children: [
-                      Text('❤️', style: const TextStyle(fontSize: 14)),
-                      const SizedBox(width: 8),
-                      Text(
-                        'support.watch_ad_support'.tr(),
-                        style: theme.textTheme.bodySmall,
-                      ),
-                    ],
-                  ),
-                ),
-              ),
               InkWell(
                 onTap: supportState.hasSupported ? null : _onSupportProjectTap,
                 borderRadius: BorderRadius.circular(8),

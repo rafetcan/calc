@@ -7,18 +7,77 @@ ve bu proje [Semantic Versioning](https://semver.org/lang/tr/) kullanmaktadır.
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-16
+
+### Added
+- **Temel bilimsel tuşlar:** √, x², xʸ, 1/x, π (tuş takımının üstünde ince bir satır)
+- **Tuş titreşimi:** menüden açılır, varsayılan kapalı
+- **Aylık soru:** `=` sonrasında ekranın üstünde kapatılabilir küçük kart; hazır seçenekler ya da serbest metin. En fazla 30 günde bir, en az 7 gündür ve 3 ayrı günde kullananlara sorulur; iki kez üst üste yanıtsız kalırsa bir daha sorulmaz. Remote Config `calc_poll` boşken hiç görünmez
+- **Kopyalama:** ekrandaki sonuca ya da geçmişteki satıra uzun basınca sonuç kopyalanır (binlik ayracı olmadan)
+- **Geçmişi temizle:** geçmiş ekranında onaylı "tümünü sil"
+- `poll.*`, `settings.vibration`, `common.copied`, `history.clear_confirm` çevirileri (TR/EN/ZH/ES/HI)
+- **AB reklam onayı (UMP):** AB/İngiltere gibi yerlerde reklamdan önce Google'ın onay formu çıkar; onay yoksa reklam isteği gönderilmez. Form, kullanıcı reklamı kabul ettiğinde sorulur (açılışı yavaşlatmaz). Gerektiğinde menüde "Reklam gizlilik seçenekleri" görünür
+- **Gizlilik Politikası** bağlantısı menüde ve tanıtım sayfasında (`site/`)
+- **App Check** (Play Integrity) istemci tarafı: Firestore'a yalnızca gerçek uygulama yazabilsin diye. Zorunlu kılma Firebase konsolunda ayrıca yapılır
+- `feedback.error.wait/send_failed`, `common.privacy/delete/locked/ad_privacy` çevirileri (TR/EN/ZH/ES/HI)
+
+### Changed
+- `google_mobile_ads` 5.3.1 → 9.3.0
+- Reklam yükleme süre sınırı (10 sn) servise taşındı; onay formunu okuma süresi sayılmaz
+- Release'de hata ayıklama kayıtları logcat'e yazılmaz
+
+### Fixed
+- Çok büyük sonuçlarda ondalık ayracı da bölgeye göre gösterilir (`1,5e+30`)
+- Koyu temada (Yeşil) işlem tuşlarının yazısı siyahtı, artık beyaz
+- Yatay ekranda tuş yazıları yarıdan kesiliyordu; artık tuşa sığana dek küçülür, ekran alanı da yatayda daralır
+- Büyük sistem yazısında alttaki küçük satır kırpılıyordu
+- 10^15 üstü sonuçlar uydurma son basamaklarla tam sayı gibi gösteriliyordu (1234567890×9999999999 = …432.832); artık bilimsel gösterim (`1,2345678899e+19`)
+- Geçmişten geri çağrılıp aynen yeniden hesaplanan işlem geçmişe ikinci kez yazılıyordu
+- Geri bildirim çok hızlı tekrar gönderilince İngilizce ham hata metni çıkıyordu; artık çevrilmiş mesaj. Diğer hatalarda da teknik metin gösterilmez
+- Ekran okuyucu: geçmişteki sil düğmesinin adı, titreşimin açık/kapalı durumu, seçili ve kilitli tema söylenir
+
+## [1.1.9] - 2026-11-18
+
+### Added
+- **Renk temaları:** Yeşil ücretsiz; Okyanus, Gün Batımı, Mor ve Gül temaları ödüllü reklam izlenerek kalıcı olarak açılır. Açılan temalar menüdeki "Renk temaları" listesinden reklamsız seçilir
+- `themes.*` çevirileri (TR/EN/ZH/ES/HI)
+
+### Changed
+- **Ödüllü reklam AdMob politikasına uyarlandı:** kalp artık reklamı doğrudan açmaz; önce ödülü söyleyen onay penceresi çıkar (**Reklamı izle** / **Vazgeç**). Reklam yalnızca kabul edilince yüklenir, ödül reklam sonuna kadar izlenince verilir. Tüm temalar açıksa kalp reklam yerine tema listesini açar
+- Reklam sonrası tanıtım kartının başlığı açılan temayı söyler
+- İzlenen reklamdan sonra yeni reklam önceden yüklenmez
+- **Daha hızlı açılış:** reklam altyapısı açılışta değil ilk reklam isteğinde başlatılır, Firebase bir kez başlatılır, açılış işleri paralel yürür. Emülatörde soğuk açılış ~1.050 ms → ~670 ms
+- Reklam SDK'sının `OPTIMIZE_INITIALIZATION` ve `OPTIMIZE_AD_LOADING` bayrakları açıldı
+
+### Removed
+- Kullanılmayan `firebase_analytics` (projede Analytics kapalı) ve `hive` paketleri
+
+### Removed
+- Destek penceresindeki "Reklam izleyerek destek ol" seçeneği ve `support.watch_ad`, `support.watch_ad_support` çevirileri (AdMob, "reklam izleyerek bizi destekle" dilini yasaklıyor)
+
+### Fixed
+- Koyu temada kalp simgesi siyah görünüyordu
+
 ## [1.1.8] - 2026-11-12
 
 ### Added
-- **Kendi uygulamalarımızın tanıtımı:** Firebase Remote Config ile uzaktan açılıp kapanır (`calc_promo_enabled`, `calc_promo_package`, `calc_promo_name`; varsayılan kapalı). Kampanya açıkken menüde tanıtım satırı ve menü simgesinde nokta görünür; kalpten izlenen reklamdan sonra teşekkür kartında "Play'de aç" düğmesi çıkar (uygulama başına en fazla 3 kez, sayfa açıldıysa bir daha çıkmaz). Kalp yine doğrudan reklamı açar, araya soru girmez
+- **Canlı sonuç:** ekran iki satırlı. Yazarken büyük satırda işlem, altında o anki sonuç görünür; `=` basınca sonuç büyük satıra geçer, işlem üstünde kalır
+- **Kendi uygulamalarımızın tanıtımı:** Firebase Remote Config ile uzaktan açılıp kapanır (`calc_promo_enabled`, `calc_promo_package`, `calc_promo_name`; varsayılan kapalı). Kampanya açıkken menüde tanıtım satırı ve menü simgesinde nokta görünür; kalpten izlenen reklamdan sonra teşekkür kartında "Play'de aç" düğmesi çıkar (kampanya başına en fazla 3 kez). Kalp yine doğrudan reklamı açar, araya soru girmez
 - `promo_shown` ve `promo_open` Analytics olayları (projede Analytics kapalı olduğu için şimdilik sayılmaz)
 - Play bağlantısında `referrer=utm_source=calc&utm_medium=promo`: tanıtılan uygulamanın Play Console edinme raporunda bu uygulamadan gelenler ayrı görünür
 - `promo.*` çevirileri (TR/EN/ZH/ES/HI)
 
 ### Fixed
+- **Nokta/virgül karışıklığı:** binlik ve ondalık ayracı ikisi de noktaydı (`1234.5` → `1.234.5`). Ayraçlar artık cihazın bölgesine göre seçilir (tr_TR, es_ES `1.234,5`; en_US, es_MX `1,234.5`); ondalık tuşu ve geçmiş ekranı da buna uyar. İç ifade ve kayıtlı geçmiş noktayla kalır
+- **Sonda kalan işaret "Error" veriyordu:** `5+3+` `=` artık 8 verir; kapanmamış parantez kendiliğinden kapanır (`2×(3+4` = 14)
+- **Art arda işaret:** `5+×` yazınca son işaret geçerli olur (`5×`); ifade `×`, `÷`, `+` ile başlayamaz. `5×-3` gibi negatif sayılar çalışmaya devam eder
+- `5.` `=` hata vermez; geçmişte saat `11:6` yerine `11:06` görünür
 - **Ekrana sığmayan sonuç:** uzun sayılar (örn. `500÷3` = `166.6666666667`) soldan kesiliyordu; yazı artık sığana kadar küçülür (48 → en az 28), en küçük boyda da sığmazsa yatay kaydırılır
 
 ### Changed
+- **Yüzde, toplama ve çıkarmada soldaki sayının yüzdesidir:** `200+5%` = 210, `200-5%` = 190 (önceden 200,05 / 199,95). Çarpma, bölme ve tek başına kullanımda değişiklik yok (`200×10%` = 20, `50%` = 0,5)
+- Hesap mantığı view'dan ayrıldı: `ExpressionEvaluator` (özyinelemeli ayrıştırıcı) ve `NumberDisplay` (gösterim); `intl` doğrudan bağımlılık oldu
+- Tek sayıya `=` basmak geçmişe kayıt eklemez
 - **Ödüllü reklam isteğe bağlı yüklenir:** reklam artık her açılışta değil, kalbe ya da "reklam izle"ye basılınca yüklenir (10 sn zaman aşımı, yüklenirken kalp yerine ilerleme göstergesi). AdMob'da gösterime dönüşmeyen istekler azalır
 - Yüklenen reklam 55 dakika sonra geçersiz sayılır; art arda basışlar tek istek üretir
 - Firebase paketleri güncellendi (`firebase_core` 4.15, `firebase_analytics` 12.6, `firebase_crashlytics` 5.4, `cloud_firestore` 6.10); `firebase_remote_config` eklendi

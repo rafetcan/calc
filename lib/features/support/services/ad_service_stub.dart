@@ -5,6 +5,10 @@ class AdService {
 
   Future<bool> loadRewardedAd() async => false;
 
+  Future<bool> privacyOptionsRequired() async => false;
+
+  Future<void> showPrivacyOptions() async {}
+
   Future<bool> showRewardedAd({
     required void Function() onRewarded,
     required void Function(String) onError,

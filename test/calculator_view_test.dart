@@ -121,7 +121,7 @@ void main() {
     testWidgets('"1234.50" binlik ayraç ve sıfır korunur', (tester) async {
       await _pump(tester);
       await _type(tester, '1234.50');
-      expect(find.text('1.234.50'), findsOneWidget);
+      expect(find.text('1,234.50'), findsOneWidget);
     });
 
     testWidgets('aynı sayıda ikinci nokta yok sayılır', (tester) async {
@@ -146,7 +146,7 @@ void main() {
     testWidgets('19 haneli sayı bozulmadan çizilir', (tester) async {
       await _pump(tester);
       await _type(tester, '1234567890123456789');
-      expect(find.text('1.234.567.890.123.456.789'), findsOneWidget);
+      expect(find.text('1,234,567,890,123,456,789'), findsOneWidget);
     });
   });
 
@@ -184,6 +184,126 @@ void main() {
       await _type(tester, '3=');
       expect(display(tester).data, '166.6666666667');
       expect(display(tester).style!.fontSize, inInclusiveRange(28, 47));
+    });
+  });
+
+  group('canlı sonuç', () {
+    String main(WidgetTester tester) =>
+        tester.widget<Text>(find.byKey(const Key('display'))).data!;
+    String secondary(WidgetTester tester) =>
+        tester.widget<Text>(find.byKey(const Key('display_secondary'))).data!;
+
+    testWidgets('yazarken altta sonuç görünür', (tester) async {
+      await _pump(tester);
+      await _type(tester, '12');
+      expect(secondary(tester), '');
+      await _type(tester, '+3');
+      expect(main(tester), '12+3');
+      expect(secondary(tester), '15');
+      await _tap(tester, '×');
+      expect(main(tester), '12+3×');
+      expect(secondary(tester), '15');
+      await _type(tester, '2');
+      expect(secondary(tester), '18');
+    });
+
+    testWidgets('= sonrası işlem üstte, sonuç büyük satırda', (tester) async {
+      await _pump(tester);
+      await _type(tester, '12+3=');
+      expect(main(tester), '15');
+      expect(secondary(tester), '12+3');
+      await _type(tester, '+1');
+      expect(main(tester), '15+1');
+      expect(secondary(tester), '16');
+    });
+
+    testWidgets('= sonrası rakam yeni hesap başlatır', (tester) async {
+      await _pump(tester);
+      await _type(tester, '12+3=7');
+      expect(main(tester), '7');
+      expect(secondary(tester), '');
+    });
+
+    testWidgets('kapanmamış parantez hesaplanır', (tester) async {
+      await _pump(tester);
+      await _type(tester, '2');
+      await _tap(tester, '×');
+      await _type(tester, '(3+4');
+      expect(secondary(tester), '14');
+      await _tap(tester, '=');
+      expect(main(tester), '14');
+      expect(secondary(tester), '2×(3+4)');
+    });
+  });
+
+  group('yüzde ve hata durumları', () {
+    String main(WidgetTester tester) =>
+        tester.widget<Text>(find.byKey(const Key('display'))).data!;
+
+    testWidgets('200 + 5% = 210, 200 - 5% = 190', (tester) async {
+      await _pump(tester);
+      await _type(tester, '200+5');
+      await _tap(tester, '%');
+      await _tap(tester, '=');
+      expect(main(tester), '210');
+      await _tap(tester, 'C');
+      await _type(tester, '200-5');
+      await _tap(tester, '%');
+      await _tap(tester, '=');
+      expect(main(tester), '190');
+    });
+
+    testWidgets('sonda kalan işaret hata vermez', (tester) async {
+      await _pump(tester);
+      await _type(tester, '5+3+=');
+      expect(main(tester), '8');
+    });
+
+    testWidgets('art arda işaret: sonuncusu geçerli', (tester) async {
+      await _pump(tester);
+      await _type(tester, '5+');
+      await _tap(tester, '×');
+      expect(main(tester), '5×');
+      await _type(tester, '-3=');
+      expect(main(tester), '-15');
+    });
+
+    testWidgets('başta × ve ÷ yazılmaz, - yazılır', (tester) async {
+      await _pump(tester);
+      await _tap(tester, '×');
+      expect(main(tester), '0');
+      await _type(tester, '-140');
+      await _tap(tester, '×');
+      await _type(tester, '-5=');
+      expect(main(tester), '700');
+    });
+
+    testWidgets('sıfıra bölme Error gösterir, sonra yeni hesap yapılır',
+        (tester) async {
+      await _pump(tester);
+      await _type(tester, '5');
+      await _tap(tester, '÷');
+      await _type(tester, '0=');
+      expect(main(tester), 'calculator.error');
+      await _type(tester, '2+2=');
+      expect(main(tester), '4');
+    });
+  });
+
+  group('bölgeye göre ayraç', () {
+    testWidgets('tr_TR: ondalık virgül, binlik nokta', (tester) async {
+      tester.platformDispatcher.localeTestValue = const Locale('tr', 'TR');
+      addTearDown(tester.platformDispatcher.clearLocaleTestValue);
+      await _pump(tester);
+      expect(find.text(','), findsOneWidget);
+      await _type(tester, '1234');
+      await _tap(tester, ',');
+      await _type(tester, '5');
+      expect(find.text('1.234,5'), findsOneWidget);
+      await _tap(tester, '×');
+      await _type(tester, '2=');
+      expect(find.text('2.469'), findsOneWidget);
+      expect(find.text('1.234,5×2'), findsOneWidget);
     });
   });
 }

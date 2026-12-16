@@ -78,11 +78,16 @@ class _FeedbackDialogState extends State<FeedbackDialog> {
       );
 
       Navigator.of(context).pop();
-    } catch (e) {
+    } on FeedbackRateLimitException {
       if (!mounted) return;
-
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(e.toString())),
+        SnackBar(content: Text('feedback.error.wait'.tr())),
+      );
+    } catch (_) {
+      // Ham hata metni (İngilizce, teknik) kullanıcıya gösterilmez.
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('feedback.error.send_failed'.tr())),
       );
     } finally {
       if (mounted) {

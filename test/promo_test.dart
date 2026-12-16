@@ -99,14 +99,15 @@ void main() {
       expect(s.shouldShowAfterAd, isFalse);
     });
 
-    test('sayfa açılınca kart bir daha çıkmaz, Play adresi açılır', () async {
+    test('sayfa açılınca Play adresi açılır, kart çıkmaya devam eder',
+        () async {
       final launched = <Uri>[];
       final events = <String>[];
       final s = await _service(launched: launched, events: events);
       await s.open('after_ad');
       expect(launched.single, _campaign.storeUri);
       expect(events, ['promo_open:after_ad']);
-      expect(s.shouldShowAfterAd, isFalse);
+      expect(s.shouldShowAfterAd, isTrue);
     });
   });
 
@@ -169,7 +170,8 @@ void main() {
           builder: (context) => TextButton(
             onPressed: () => showDialog<void>(
               context: context,
-              builder: (_) => PromoThanksDialog(promoService: s),
+              builder: (_) =>
+                  PromoThanksDialog(promoService: s, title: 'Tema açıldı'),
             ),
             child: const Text('aç'),
           ),

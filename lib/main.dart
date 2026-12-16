@@ -1,5 +1,5 @@
-import 'package:firebase_core/firebase_core.dart' hide FirebaseService;
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -14,39 +14,53 @@ import 'features/calculator/views/history_view.dart';
 import 'features/feedback/services/feedback_service.dart';
 import 'features/feedback/views/feedback_dialog.dart';
 import 'core/di/locator.dart';
-import 'firebase_options.dart';
 import 'features/support/services/support_state_service.dart';
 import 'features/promo/services/promo_service.dart';
 import 'features/promo/services/promo_remote_config.dart';
-import 'package:google_mobile_ads/google_mobile_ads.dart';
+import 'features/poll/services/poll_service.dart';
+import 'features/poll/services/poll_remote_config.dart';
+import 'core/services/key_vibration_service.dart';
 
 void main() async {
+  // Release'de hata ayıklama kayıtları logcat'e yazılmaz.
+  if (kReleaseMode) debugPrint = (String? message, {int? wrapWidth}) {};
   WidgetsFlutterBinding.ensureInitialized();
-  try {
-    await MobileAds.instance.initialize();
-  } catch (_) {
-    // Ads not supported on this platform (e.g. web)
-  }
-  await Firebase.initializeApp(
-    options: DefaultFirebaseOptions.currentPlatform,
-  );
+  // Açılışta yalnızca ilk ekran için gerekenler beklenir. Reklam altyapısı
+  // kalbe basılınca başlatılır (AdService).
+  final results = await Future.wait([
+    FirebaseService.initialize(),
+    EasyLocalization.ensureInitialized(),
+    SharedPreferences.getInstance(),
+  ]);
   setupLocator();
-  await EasyLocalization.ensureInitialized();
-  await FirebaseService.initialize();
 
-  final prefs = await SharedPreferences.getInstance();
+  final prefs = results[2] as SharedPreferences;
   final historyService = HistoryService(prefs);
   final supportStateService = SupportStateService(prefs);
 
-  // Tanıtım ayarı arka planda okunur; açılışı bekletmez.
+  // Tanıtım ayarı arka planda okunur; açılışı bekletmez. Firebase projesinde
+  // Analytics kapalı olduğundan olay kaydedilmez; ölçüm Play referrer'ı ile.
   final promoService = PromoService(
     prefs,
     fetch: fetchPromoFromRemoteConfig,
-    logEvent: (name, params) =>
-        FirebaseService.logEvent(name: name, parameters: params),
   );
   getIt.registerSingleton<PromoService>(promoService);
-  promoService.load();
+
+  // Aylık soru: yanıt geri bildirim koleksiyonuna etiketli yazılır.
+  final pollService = PollService(
+    prefs,
+    fetch: fetchPollFromRemoteConfig,
+    submit: (message) async {
+      if (pollTestMode) return debugPrint('Poll (test): $message');
+      await getIt
+          .get<FeedbackService>()
+          .submitFeedback(type: 'other', message: message);
+    },
+  )..recordUse();
+  getIt.registerSingleton<PollService>(pollService);
+  getIt.registerSingleton<KeyVibrationService>(KeyVibrationService(prefs));
+
+  promoService.load().then((_) => pollService.load());
 
   runApp(
     EasyLocalization(
@@ -128,8 +142,8 @@ class _MyAppState extends State<MyApp> {
           localizationsDelegates: context.localizationDelegates,
           supportedLocales: context.supportedLocales,
           locale: context.locale,
-          theme: AppTheme.lightTheme,
-          darkTheme: AppTheme.darkTheme,
+          theme: AppTheme.light(themeService.colorTheme),
+          darkTheme: AppTheme.dark(themeService.colorTheme),
           themeMode: themeService.themeMode,
           home: const CalculatorView(),
         );

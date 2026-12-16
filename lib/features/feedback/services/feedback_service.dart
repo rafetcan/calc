@@ -50,8 +50,7 @@ class FeedbackService {
     String? email,
   }) async {
     if (!await canSubmitFeedback()) {
-      throw Exception(
-          'Please wait at least 1 minute between feedback submissions');
+      throw const FeedbackRateLimitException();
     }
 
     final deviceInfo = await _getDeviceInfo();
@@ -73,4 +72,9 @@ class FeedbackService {
         .set(feedback.toMap());
     _lastFeedbackTime = DateTime.now();
   }
+}
+
+/// Son gönderimden bu yana 1 dakika geçmeden yeniden gönderilmeye çalışıldı.
+class FeedbackRateLimitException implements Exception {
+  const FeedbackRateLimitException();
 }

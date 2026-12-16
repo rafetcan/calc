@@ -10,7 +10,8 @@ class PromoCampaign {
   const PromoCampaign({required this.package, required this.name});
 
   static const _ownPackage = 'com.akidesoft.calc';
-  static final _packagePattern = RegExp(r'^[a-zA-Z][a-zA-Z0-9_]*(\.[a-zA-Z][a-zA-Z0-9_]*)+$');
+  static final _packagePattern =
+      RegExp(r'^[a-zA-Z][a-zA-Z0-9_]*(\.[a-zA-Z][a-zA-Z0-9_]*)+$');
 
   /// Uzak değerlerden kampanya üretir; kapalıysa ya da değerler geçersizse
   /// `null` döner (tanıtım hiç görünmez).
@@ -36,7 +37,8 @@ class PromoCampaign {
 
 typedef PromoFetcher = Future<PromoCampaign?> Function();
 typedef PromoLauncher = Future<bool> Function(Uri uri);
-typedef PromoEventLogger = void Function(String name, Map<String, Object> params);
+typedef PromoEventLogger = void Function(
+    String name, Map<String, Object> params);
 
 /// Tanıtımın nerede ve kaç kez gösterileceğini yönetir. Kalp her zaman
 /// reklam açar; tanıtım yalnızca reklamdan sonraki teşekkür kartında ve
@@ -79,8 +81,6 @@ class PromoService extends ChangeNotifier {
     notifyListeners();
   }
 
-  bool get _opened => _campaign != null && (_prefs.getBool(_key('opened')) ?? false);
-
   /// Menü ikonundaki "yeni" noktası: kullanıcı menüyü açana kadar görünür.
   bool get showMenuDot =>
       _campaign != null && !(_prefs.getBool(_key('menu_seen')) ?? false);
@@ -91,11 +91,10 @@ class PromoService extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Reklam sonrası kart: kullanıcı sayfayı açtıysa ya da kartı yeterince
-  /// gördüyse bir daha çıkmaz.
+  /// Reklam sonrası kart: aynı kampanya için [maxAfterAdShows] kez çıkar.
+  /// Play sayfasını açmış olmak kartı engellemez (açmak yüklemek değildir).
   bool get shouldShowAfterAd =>
       _campaign != null &&
-      !_opened &&
       (_prefs.getInt(_key('after_ad_shows')) ?? 0) < maxAfterAdShows;
 
   Future<void> markAfterAdShown() async {
@@ -109,8 +108,8 @@ class PromoService extends ChangeNotifier {
   Future<void> open(String source) async {
     final campaign = _campaign;
     if (campaign == null) return;
-    _logEvent?.call('promo_open', {'package': campaign.package, 'source': source});
-    await _prefs.setBool(_key('opened'), true);
+    _logEvent
+        ?.call('promo_open', {'package': campaign.package, 'source': source});
     try {
       await _launch(campaign.storeUri);
     } catch (e) {

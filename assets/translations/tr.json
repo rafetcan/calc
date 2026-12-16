@@ -21,6 +21,7 @@
         }
     },
     "settings": {
+        "vibration": "Tuş titreşimi",
         "language": "Dil",
         "theme": {
             "title": "Tema",
@@ -30,6 +31,7 @@
         }
     },
     "history": {
+        "clear_confirm": "Tüm geçmiş silinsin mi? Bu geri alınamaz.",
         "title": "Geçmiş",
         "clear": "Geçmişi Temizle",
         "empty": "Geçmiş boş"
@@ -49,10 +51,17 @@
         "success": "Geri bildiriminiz için teşekkürler!",
         "error": {
             "message_required": "Lütfen bir mesaj girin",
+            "wait": "Lütfen bir dakika sonra tekrar deneyin",
+            "send_failed": "Gönderilemedi. İnternet bağlantınızı kontrol edip tekrar deneyin",
             "invalid_email": "Geçersiz e-posta adresi"
         }
     },
     "common": {
+        "privacy": "Gizlilik Politikası",
+        "delete": "Sil",
+        "locked": "Kilitli",
+        "ad_privacy": "Reklam gizlilik seçenekleri",
+        "copied": "Kopyalandı",
         "cancel": "İptal",
         "copy": "Kopyala",
         "paste": "Yapıştır"
@@ -65,7 +74,6 @@
         "info": "Destek ve yardım için lütfen Geri Bildirim seçeneğini kullanın.",
         "choose_option": "Nasıl destek olmak istersiniz?",
         "purchase": "Satın Al",
-        "watch_ad": "Reklam izleyerek destek ol",
         "thank_you": "Desteğiniz için teşekkürler!",
         "ad_error": "Reklam yüklenemedi. Lütfen daha sonra tekrar deneyin.",
         "akidesoft_apps": "AkideSoft Uygulamaları",
@@ -74,7 +82,6 @@
         "app_finkasa": "Finkasa",
         "app_bmi": "VKİ Ölçer",
         "support_section": "Destek ol",
-        "watch_ad_support": "Reklam izleyerek destek ol",
         "buy_coffee": "Kahve ısmarla",
         "support_project": "Projeyi Destekle",
         "already_supported": "Projeyi zaten desteklediniz. Teşekkürler!",
@@ -84,5 +91,24 @@
         "new_app": "Yeni uygulamamıza göz atın: {name}",
         "open": "Play'de aç",
         "close": "Kapat"
+    },
+    "themes": {
+        "title": "Renk temaları",
+        "offer_title": "{name} temasını aç",
+        "offer_body": "Kısa bir reklamı sonuna kadar izle, {name} teması kalıcı olarak açılsın.",
+        "watch": "Reklamı izle",
+        "not_now": "Vazgeç",
+        "unlocked": "{name} teması açıldı",
+        "not_completed": "Tema açılmadı: reklam sonuna kadar izlenmedi.",
+        "green": "Yeşil",
+        "ocean": "Okyanus",
+        "sunset": "Gün Batımı",
+        "violet": "Mor",
+        "rose": "Gül"
+    },
+    "poll": {
+        "question": "Sırada ne olsun? Oyunuzu verin",
+        "other": "Başka bir şey yazın",
+        "thanks": "Teşekkürler, oyunuz alındı!"
     }
 }

@@ -21,6 +21,7 @@
         }
     },
     "settings": {
+        "vibration": "Vibración de teclas",
         "language": "Idioma",
         "theme": {
             "title": "Tema",
@@ -30,6 +31,7 @@
         }
     },
     "history": {
+        "clear_confirm": "¿Borrar todo el historial? No se puede deshacer.",
         "title": "Historial",
         "clear": "Limpiar Historial",
         "empty": "El historial está vacío"
@@ -49,10 +51,17 @@
         "success": "¡Gracias por tus comentarios!",
         "error": {
             "message_required": "Por favor ingresa un mensaje",
+            "wait": "Inténtalo de nuevo en un minuto",
+            "send_failed": "No se pudo enviar. Comprueba tu conexión a internet e inténtalo de nuevo",
             "invalid_email": "Dirección de correo electrónico inválida"
         }
     },
     "common": {
+        "privacy": "Política de privacidad",
+        "delete": "Eliminar",
+        "locked": "Bloqueado",
+        "ad_privacy": "Opciones de privacidad de anuncios",
+        "copied": "Copiado",
         "cancel": "Cancelar",
         "copy": "Copiar",
         "paste": "Pegar"
@@ -65,7 +74,6 @@
         "info": "Para soporte y asistencia, utilice la opción de Comentarios.",
         "choose_option": "¿Cómo te gustaría apoyar?",
         "purchase": "Comprar",
-        "watch_ad": "Apoyar viendo un anuncio",
         "thank_you": "¡Gracias por tu apoyo!",
         "ad_error": "No se pudo cargar el anuncio. Inténtalo más tarde.",
         "akidesoft_apps": "Aplicaciones AkideSoft",
@@ -74,7 +82,6 @@
         "app_finkasa": "Finkasa",
         "app_bmi": "Calculadora IMC",
         "support_section": "Apoyar",
-        "watch_ad_support": "Apoyar viendo un anuncio",
         "buy_coffee": "Invítame un café",
         "support_project": "Apoyar el proyecto",
         "already_supported": "Ya apoyaste el proyecto. ¡Gracias!"
@@ -83,5 +90,24 @@
         "new_app": "Descubre nuestra nueva app: {name}",
         "open": "Abrir en Play",
         "close": "Cerrar"
+    },
+    "themes": {
+        "title": "Temas de color",
+        "offer_title": "Desbloquear el tema {name}",
+        "offer_body": "Mira un anuncio corto hasta el final para desbloquear el tema {name} para siempre.",
+        "watch": "Ver anuncio",
+        "not_now": "Ahora no",
+        "unlocked": "Tema {name} desbloqueado",
+        "not_completed": "Tema no desbloqueado: el anuncio no se vio hasta el final.",
+        "green": "Verde",
+        "ocean": "Océano",
+        "sunset": "Atardecer",
+        "violet": "Violeta",
+        "rose": "Rosa"
+    },
+    "poll": {
+        "question": "¿Qué añadimos ahora? Vota",
+        "other": "Sugiere otra cosa",
+        "thanks": "¡Gracias, hemos recibido tu voto!"
     }
 }
