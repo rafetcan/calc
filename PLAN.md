@@ -91,7 +91,7 @@ Her ay (ayın ilk haftası):
 
 Kurallar (kodda sabit, `PollService`): en az 7 gündür ve 3 ayrı günde kullanan, 30 günde en fazla bir kez, iki kez üst üste yanıtlamayana bir daha sorulmaz.
 
-İlk soru (`2027-01`), henüz Remote Config'e girilmedi:
+İlk soru (`2027-01`), Remote Config'e 2026-12-16'da girildi ve yayınlandı (Version 3):
 
 ```json
 {"id":"2027-01","options":[
@@ -102,7 +102,7 @@ Kurallar (kodda sabit, `PollService`): en az 7 gündür ve 3 ayrı günde kullan
 ```
 
 ## Bekleyen diğer işler
-- **1.2.0 Play'e yüklendikten sonra:** ilk soruyu (yukarıdaki JSON) Remote Config'e gir. 1.2.0'daki kullanıcılar ilk kez en erken 7 gün sonra görür.
+- ~~İlk soruyu Remote Config'e gir~~ ✅ 2026-12-16 (1.2.0 açık testte taslak). 1.2.0'daki kullanıcılar ilk kez en erken 7 gün sonra görür.
 - ~~UMP / GDPR rıza akışı~~ ✅ (1.2.0+14, kodda). ~~AdMob GDPR mesajı~~ ✅ 2026-12-16: "Hesap Makinesi AB Onay" yayında (İngilizce + de, fr, es, it, nl, pl, pt-PT; "İzin vermeyin" tüm ülkelerde açık). Akide Blok: Block Puzzle, Bedtime Stories for Kids ve BMI'de de AB mesajı yok.
 - App Check: ~~calc'ı Play Integrity ile kaydet~~ ✅ 2026-12-16 (Play imza SHA-256). **Zorunlu kılma (Enforce) açık değil:** `feedback-appss` paylaşılan proje; Firestore için Enforce yalnızca o projeye yazan diğer uygulamalar da App Check gönderir hale gelince açılmalı, yoksa onların geri bildirimi kesilir. Metrikler bölümünden doğrulanmamış istek oranına bakılarak karar verilir.
 - **Firebase API anahtarı:** Android anahtarı zaten 26 Firebase API'siyle sınırlı; uygulama kısıtı (paket + SHA-1) bilerek eklenmedi. Anahtarı calc, Stories And Tales ve WorkTime paylaşıyor; eksik parmak izi (upload/debug imzalı APK'lar dahil) üçünün de Firebase çağrılarını keser. Asıl koruma App Check.
