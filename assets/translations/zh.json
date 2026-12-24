@@ -2,7 +2,7 @@
     "app": {
         "title": "计算器",
         "settings": "设置",
-        "history": "历史",
+        "history": "历史记录",
         "support": "支持"
     },
     "calculator": {
@@ -33,8 +33,8 @@
     "history": {
         "clear_confirm": "要删除全部历史记录吗？此操作无法撤销。",
         "title": "历史",
-        "clear": "清除历史",
-        "empty": "历史为空"
+        "clear": "清除历史记录",
+        "empty": "暂无历史记录"
     },
     "feedback": {
         "title": "反馈",
@@ -42,13 +42,14 @@
         "type": {
             "label": "类型",
             "bug": "错误报告",
-            "feature": "功能请求",
+            "feature": "功能建议",
             "other": "其他"
         },
         "message": "消息",
         "email": "电子邮件（可选）",
         "submit": "提交",
         "success": "感谢您的反馈！",
+        "queued": "当前无网络连接。联网后将自动发送您的消息",
         "error": {
             "message_required": "请输入消息",
             "wait": "请一分钟后再试",
@@ -75,6 +76,7 @@
         "choose_option": "请选择您的支持方式：",
         "purchase": "购买",
         "thank_you": "感谢您的支持！",
+        "purchase_error": "购买未能完成，请稍后重试",
         "ad_error": "广告无法加载，请稍后再试。",
         "akidesoft_apps": "AkideSoft 应用",
         "app_stories": "故事与童话",
@@ -92,7 +94,7 @@
         "close": "关闭"
     },
     "themes": {
-        "title": "颜色主题",
+        "title": "主题颜色",
         "offer_title": "解锁{name}主题",
         "offer_body": "完整观看一段短广告，即可永久解锁{name}主题。",
         "watch": "观看广告",

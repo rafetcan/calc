@@ -64,8 +64,9 @@ class _SupportDialogState extends State<SupportDialog> {
     final purchaseService = getIt.get<PurchaseService>();
     await purchaseService.purchaseSupport(
       onSuccess: () async {
-        if (!mounted) return;
+        // Pencere kapatılmış olsa da satın alma kaydedilir.
         await supportState.setSupported();
+        if (!mounted) return;
         widget.onSupportSuccess?.call();
         if (mounted) {
           ScaffoldMessenger.of(context).showSnackBar(
@@ -74,10 +75,11 @@ class _SupportDialogState extends State<SupportDialog> {
           Navigator.pop(context);
         }
       },
-      onError: (msg) {
+      onError: (_) {
+        // Ham hata metni (teknik, tek dilde) kullanıcıya gösterilmez.
         if (mounted) {
           ScaffoldMessenger.of(context).showSnackBar(
-            SnackBar(content: Text(msg)),
+            SnackBar(content: Text('support.purchase_error'.tr())),
           );
         }
       },

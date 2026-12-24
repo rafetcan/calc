@@ -1,0 +1,4 @@
+• Uygulama artık 20 dilde kullanılabiliyor.
+• Uygulamanın dilini Android ayarlarından seçebilirsiniz (Android 13 ve üstü).
+• Küçük ekranlarda menü yazıları artık kesilmiyor.
+• Sonuçlar daha doğru: 1 ÷ 3 × 3 artık tam 1.

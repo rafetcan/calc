@@ -6,13 +6,12 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'core/services/theme_service.dart';
 import 'core/services/firebase_service.dart';
+import 'core/localization/app_locales.dart';
 import 'core/theme/app_theme.dart';
 import 'features/calculator/viewmodels/calculator_viewmodel.dart';
 import 'features/calculator/views/calculator_view.dart';
 import 'features/calculator/services/history_service.dart';
-import 'features/calculator/views/history_view.dart';
 import 'features/feedback/services/feedback_service.dart';
-import 'features/feedback/views/feedback_dialog.dart';
 import 'core/di/locator.dart';
 import 'features/support/services/support_state_service.dart';
 import 'features/promo/services/promo_service.dart';
@@ -64,15 +63,14 @@ void main() async {
 
   runApp(
     EasyLocalization(
-      supportedLocales: const [
-        Locale('en'),
-        Locale('tr'),
-        Locale('zh'),
-        Locale('es'),
-        Locale('hi'),
-      ],
+      supportedLocales: AppLocales.supported,
+      // Dil, uygulama içinde seçilmez; telefonun dil listesinden gelir.
+      startLocale: AppLocales.resolve(
+          WidgetsBinding.instance.platformDispatcher.locales),
+      saveLocale: false,
       path: 'assets/translations',
-      fallbackLocale: const Locale('en'),
+      fallbackLocale: AppLocales.english,
+      useFallbackTranslations: true,
       child: MultiProvider(
         providers: [
           ChangeNotifierProvider<HistoryService>.value(
@@ -110,25 +108,33 @@ class _MyAppState extends State<MyApp> {
   static const MethodChannel _channel =
       MethodChannel('com.akidesoft.calc/deeplink');
 
+  /// Uygulama kısayolunun adresi; [CalculatorView] açar.
+  final ValueNotifier<String?> _route = ValueNotifier<String?>(null);
+
   @override
   void initState() {
     super.initState();
+    // Uygulama açıkken basılan kısayol.
+    _channel.setMethodCallHandler((call) async {
+      if (call.method == 'route') _route.value = call.arguments as String?;
+    });
     _getInitialRoute();
   }
 
+  @override
+  void dispose() {
+    _channel.setMethodCallHandler(null);
+    _route.dispose();
+    super.dispose();
+  }
+
+  /// Uygulamayı açan kısayol.
   Future<void> _getInitialRoute() async {
     try {
-      final String? route = await _channel.invokeMethod('getInitialRoute');
-      if (route != null && mounted) {
-        // Wait for the first frame to ensure context is available
-        WidgetsBinding.instance.addPostFrameCallback((_) {
-          if (mounted) {
-            _navigateToRoute(route);
-          }
-        });
-      }
-    } catch (e) {
-      // Handle error silently
+      final route = await _channel.invokeMethod<String>('getInitialRoute');
+      if (route != null && mounted) _route.value = route;
+    } catch (_) {
+      // Kanal yalnızca Android'de var.
     }
   }
 
@@ -145,39 +151,9 @@ class _MyAppState extends State<MyApp> {
           theme: AppTheme.light(themeService.colorTheme),
           darkTheme: AppTheme.dark(themeService.colorTheme),
           themeMode: themeService.themeMode,
-          home: const CalculatorView(),
+          home: CalculatorView(route: _route),
         );
       },
     );
-  }
-
-  void _navigateToRoute(String route) {
-    if (!mounted) return;
-    final context = this.context;
-
-    switch (route) {
-      case 'calc://history':
-        Navigator.push(
-          context,
-          MaterialPageRoute(
-            builder: (context) => HistoryView(
-              historyService: context.read<HistoryService>(),
-            ),
-          ),
-        );
-        break;
-      case 'calc://feedback':
-        showDialog(
-          context: context,
-          builder: (context) => FeedbackDialog(
-            feedbackService: context.read<FeedbackService>(),
-          ),
-        );
-        break;
-      case 'calc://calculator':
-      default:
-        // Already on calculator view
-        break;
-    }
   }
 }

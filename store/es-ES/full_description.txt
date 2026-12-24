@@ -1,0 +1,14 @@
+Una calculadora sencilla para las cuentas de cada día. Teclas grandes, números fáciles de leer y el resultado a la vista mientras escribes.
+
+FUNCIONES
+• Operaciones básicas, paréntesis y porcentajes: 200 + 5 % = 210
+• Teclas científicas: √, x², xʸ, 1/x y π
+• El resultado aparece mientras escribes
+• Historial de las últimas 100 operaciones: toca para reutilizar, mantén pulsado para copiar
+• Modo claro y oscuro, además de temas de color
+• Los números siguen el formato de tu región
+• Vibración de teclas opcional
+• Calcula sin conexión a internet
+
+ANUNCIOS Y COMPRAS
+Ningún anuncio interrumpe tus cálculos. Solo se muestra un anuncio si decides verlo para desbloquear un tema de color adicional. Una compra opcional permite apoyar el proyecto.

@@ -78,6 +78,12 @@ class _FeedbackDialogState extends State<FeedbackDialog> {
       );
 
       Navigator.of(context).pop();
+    } on FeedbackQueuedException {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('feedback.queued'.tr())),
+      );
+      Navigator.of(context).pop();
     } on FeedbackRateLimitException {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(

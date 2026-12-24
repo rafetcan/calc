@@ -49,6 +49,7 @@
         "email": "Email (optional)",
         "submit": "Submit",
         "success": "Thank you for your feedback!",
+        "queued": "You're offline. Your message will be sent when you're back online",
         "error": {
             "message_required": "Please enter a message",
             "wait": "Please try again in a minute",
@@ -75,6 +76,7 @@
         "choose_option": "Choose how you would like to support:",
         "purchase": "Purchase",
         "thank_you": "Thank you for your support!",
+        "purchase_error": "The purchase couldn't be completed. Please try again later",
         "ad_error": "Ad could not be loaded. Please try again later.",
         "akidesoft_apps": "AkideSoft Apps",
         "app_stories": "Stories and Tales",

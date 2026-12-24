@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calcolatrice</string>
+    <string name="shortcut_calculator">Calcolatrice</string>
+    <string name="shortcut_calculator_long">Apri la calcolatrice</string>
+    <string name="shortcut_history">Cronologia</string>
+    <string name="shortcut_history_long">Vedi la cronologia</string>
+    <string name="shortcut_feedback">Feedback</string>
+    <string name="shortcut_feedback_long">Invia feedback</string>
+</resources>

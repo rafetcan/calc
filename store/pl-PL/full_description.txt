@@ -1,0 +1,14 @@
+Prosty kalkulator do codziennych obliczeń. Duże klawisze, czytelne cyfry i wynik widoczny już podczas wpisywania.
+
+FUNKCJE
+• Podstawowe działania, nawiasy i procenty: 200 + 5% = 210
+• Klawisze naukowe: √, x², xʸ, 1/x i π
+• Wynik pojawia się podczas wpisywania
+• Historia ostatnich 100 obliczeń: dotknij, aby użyć ponownie, przytrzymaj, aby skopiować
+• Tryb jasny i ciemny oraz motywy kolorów
+• Liczby w formacie Twojego regionu
+• Opcjonalne wibracje klawiszy
+• Liczy bez połączenia z internetem
+
+REKLAMY I ZAKUPY
+Reklamy nie przerywają obliczeń. Reklama pojawia się tylko wtedy, gdy zdecydujesz się ją obejrzeć, aby odblokować dodatkowy motyw kolorów. Projekt można wesprzeć opcjonalnym zakupem.

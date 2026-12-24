@@ -1,0 +1,83 @@
+{
+    "app": {
+        "title": "Calculadora",
+        "settings": "Configurações",
+        "history": "Histórico"
+    },
+    "calculator": {
+        "error": "Erro"
+    },
+    "settings": {
+        "vibration": "Vibração das teclas"
+    },
+    "history": {
+        "clear_confirm": "Excluir todo o histórico? Não é possível desfazer.",
+        "clear": "Limpar histórico",
+        "empty": "O histórico está vazio"
+    },
+    "feedback": {
+        "title": "Feedback",
+        "rate_on_play": "Avaliar no Google Play",
+        "type": {
+            "bug": "Relatar erro",
+            "feature": "Sugerir recurso",
+            "other": "Outro"
+        },
+        "message": "Mensagem",
+        "submit": "Enviar",
+        "success": "Agradecemos seu feedback!",
+        "queued": "Você está sem internet. Sua mensagem será enviada quando a conexão voltar",
+        "error": {
+            "message_required": "Digite uma mensagem",
+            "wait": "Tente novamente em um minuto",
+            "send_failed": "Não foi possível enviar. Verifique sua conexão com a internet e tente novamente"
+        }
+    },
+    "common": {
+        "privacy": "Política de Privacidade",
+        "delete": "Excluir",
+        "locked": "Bloqueado",
+        "ad_privacy": "Opções de privacidade de anúncios",
+        "copied": "Copiado",
+        "cancel": "Cancelar"
+    },
+    "theme": {
+        "light": "Tema claro",
+        "dark": "Tema escuro"
+    },
+    "support": {
+        "thank_you": "Agradecemos seu apoio!",
+        "purchase_error": "Não foi possível concluir a compra. Tente novamente mais tarde",
+        "ad_error": "Não foi possível carregar o anúncio. Tente novamente mais tarde.",
+        "akidesoft_apps": "Apps da AkideSoft",
+        "app_stories": "Histórias e Contos",
+        "other_apps": "Outros apps",
+        "support_section": "Apoiar",
+        "support_project": "Apoiar o projeto",
+        "already_supported": "Você já apoiou o projeto. Agradecemos!"
+    },
+    "promo": {
+        "new_app": "Conheça nosso novo app: {name}",
+        "open": "Abrir no Play",
+        "close": "Fechar"
+    },
+    "themes": {
+        "title": "Temas de cores",
+        "offer_title": "Desbloquear o tema {name}",
+        "offer_body": "Assista a um anúncio curto até o fim para desbloquear o tema {name} para sempre.",
+        "watch": "Assistir ao anúncio",
+        "not_now": "Agora não",
+        "unlocked": "Tema {name} desbloqueado",
+        "not_completed": "Tema não desbloqueado: o anúncio não foi assistido até o fim.",
+        "green": "Verde",
+        "ocean": "Oceano",
+        "sunset": "Pôr do sol",
+        "violet": "Violeta",
+        "rose": "Rosa"
+    },
+    "poll": {
+        "question": "O que devemos adicionar? Vote",
+        "other": "Sugerir outra coisa",
+        "thanks": "Voto registrado. Agradecemos!"
+    }
+}

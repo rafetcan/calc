@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalkulator</string>
+    <string name="shortcut_calculator">Kalkulator</string>
+    <string name="shortcut_calculator_long">Buka kalkulator</string>
+    <string name="shortcut_history">Riwayat</string>
+    <string name="shortcut_history_long">Lihat riwayat</string>
+    <string name="shortcut_feedback">Masukan</string>
+    <string name="shortcut_feedback_long">Kirim masukan</string>
+</resources>

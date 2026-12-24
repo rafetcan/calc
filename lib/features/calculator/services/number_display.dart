@@ -5,11 +5,18 @@ import 'package:intl/intl.dart';
 /// hale getirir. Ondalık ve binlik ayracı cihazın bölgesine göre seçilir:
 /// tr_TR / es_ES `1.234,5`, en_US / es_MX `1,234.5`.
 class NumberDisplay {
-  const NumberDisplay({required this.decimal, required this.group});
+  const NumberDisplay({
+    required this.decimal,
+    required this.group,
+    this.indianGrouping = false,
+  });
 
   /// Ayraçlar birbirinden farklı olmak zorundadır.
   final String decimal;
   final String group;
+
+  /// Hindistan ve Bangladeş'teki gibi: 12,34,567 (ilk üç, sonra ikişer hane).
+  final bool indianGrouping;
 
   static const fallback = NumberDisplay(decimal: '.', group: ',');
 
@@ -22,10 +29,17 @@ class NumberDisplay {
       // tuş takımıyla uyuşmaz).
       final decimal = symbols.DECIMAL_SEP == ',' ? ',' : '.';
       var group = symbols.GROUP_SEP;
-      if (group.isEmpty || group == decimal) {
+      // Tuş takımı 0-9 kullanır; bilinmeyen ayraç (ör. Arapça ٬) karışmasın.
+      if (!const {'.', ',', ' ', '\u00A0', '\u202F', "'", '’'}
+              .contains(group) ||
+          group == decimal) {
         group = decimal == ',' ? '.' : ',';
       }
-      return NumberDisplay(decimal: decimal, group: group);
+      return NumberDisplay(
+        decimal: decimal,
+        group: group,
+        indianGrouping: symbols.DECIMAL_PATTERN.contains('#,##,##'),
+      );
     } catch (_) {
       return fallback;
     }
@@ -92,7 +106,11 @@ class NumberDisplay {
   String _grouped(String digits) {
     final out = StringBuffer();
     for (var i = 0; i < digits.length; i++) {
-      if (i > 0 && (digits.length - i) % 3 == 0) out.write(group);
+      final left = digits.length - i;
+      final boundary = indianGrouping && left > 3
+          ? (left - 3).isEven
+          : left % 3 == 0;
+      if (i > 0 && boundary) out.write(group);
       out.write(digits[i]);
     }
     return out.toString();

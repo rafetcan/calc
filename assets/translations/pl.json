@@ -1,0 +1,83 @@
+{
+    "app": {
+        "title": "Kalkulator",
+        "settings": "Ustawienia",
+        "history": "Historia"
+    },
+    "calculator": {
+        "error": "Błąd"
+    },
+    "settings": {
+        "vibration": "Wibracje klawiszy"
+    },
+    "history": {
+        "clear_confirm": "Usunąć całą historię? Tej operacji nie można cofnąć.",
+        "clear": "Wyczyść historię",
+        "empty": "Historia jest pusta"
+    },
+    "feedback": {
+        "title": "Opinia",
+        "rate_on_play": "Oceń w Google Play",
+        "type": {
+            "bug": "Zgłoś błąd",
+            "feature": "Zaproponuj funkcję",
+            "other": "Inne"
+        },
+        "message": "Wiadomość",
+        "submit": "Wyślij",
+        "success": "Dziękujemy za opinię!",
+        "queued": "Brak połączenia. Wiadomość zostanie wysłana, gdy wróci internet",
+        "error": {
+            "message_required": "Wpisz wiadomość",
+            "wait": "Spróbuj ponownie za minutę",
+            "send_failed": "Nie udało się wysłać. Sprawdź połączenie z internetem i spróbuj ponownie"
+        }
+    },
+    "common": {
+        "privacy": "Polityka prywatności",
+        "delete": "Usuń",
+        "locked": "Zablokowane",
+        "ad_privacy": "Opcje prywatności reklam",
+        "copied": "Skopiowano",
+        "cancel": "Anuluj"
+    },
+    "theme": {
+        "light": "Jasny motyw",
+        "dark": "Ciemny motyw"
+    },
+    "support": {
+        "thank_you": "Dziękujemy za wsparcie!",
+        "purchase_error": "Nie udało się dokończyć zakupu. Spróbuj ponownie później",
+        "ad_error": "Nie udało się wczytać reklamy. Spróbuj ponownie później.",
+        "akidesoft_apps": "Aplikacje AkideSoft",
+        "app_stories": "Opowieści i bajki",
+        "other_apps": "Inne aplikacje",
+        "support_section": "Wsparcie",
+        "support_project": "Wesprzyj projekt",
+        "already_supported": "Projekt ma już Twoje wsparcie. Dziękujemy!"
+    },
+    "promo": {
+        "new_app": "Poznaj naszą nową aplikację: {name}",
+        "open": "Otwórz w Play",
+        "close": "Zamknij"
+    },
+    "themes": {
+        "title": "Motywy kolorów",
+        "offer_title": "Odblokuj motyw „{name}”",
+        "offer_body": "Obejrzyj krótką reklamę do końca, aby na stałe odblokować motyw „{name}”.",
+        "watch": "Obejrzyj reklamę",
+        "not_now": "Nie teraz",
+        "unlocked": "Odblokowano motyw „{name}”",
+        "not_completed": "Motyw nie został odblokowany: reklama nie została obejrzana do końca.",
+        "green": "Zielony",
+        "ocean": "Ocean",
+        "sunset": "Zachód słońca",
+        "violet": "Fioletowy",
+        "rose": "Różany"
+    },
+    "poll": {
+        "question": "Co dodać w następnej kolejności? Zagłosuj",
+        "other": "Zaproponuj coś innego",
+        "thanks": "Dziękujemy, Twój głos został zapisany!"
+    }
+}

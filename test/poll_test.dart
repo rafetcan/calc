@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:calc/core/localization/app_locales.dart';
 import 'package:calc/core/di/locator.dart';
 import 'package:calc/core/services/theme_service.dart';
 import 'package:calc/features/calculator/services/history_service.dart';
@@ -179,8 +180,8 @@ void main() {
     expect(find.text('poll.thanks'), findsOneWidget);
   });
 
-  test('metinler 5 dilde var', () {
-    for (final lang in ['tr', 'en', 'es', 'zh', 'hi']) {
+  test('metinler 20 dilde var', () {
+    for (final lang in AppLocales.supported.map((l) => l.toLanguageTag())) {
       final json = jsonDecode(
               File('assets/translations/$lang.json').readAsStringSync())
           as Map<String, dynamic>;

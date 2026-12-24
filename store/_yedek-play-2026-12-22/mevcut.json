@@ -1,0 +1,230 @@
+{
+    "details":  {
+                    "defaultLanguage":  "en-US",
+                    "contactWebsite":  "https://akidesoft.com/",
+                    "contactEmail":  "info@akidesoft.com"
+                },
+    "listings":  [
+                     {
+                         "language":  "en-US",
+                         "title":  "Calculator",
+                         "fullDescription":  "Calculator – Dark Mode, History \u0026 Ad-Free\n\nExperience a seamless and powerful calculation tool designed for simplicity. With a clean interface and zero ads, focus on your tasks without interruptions.\n\nKey Features:\n\nAd-Free: A smooth experience with no advertisements.\n\nDark Mode: Easy on the eyes with a sleek dark theme.\n\nHistory: Quickly track and reuse your previous calculations.\n\nSimple \u0026 Fast: Optimized for speed and everyday efficiency.\n\n100% Free: No hidden costs or in-app purchases.\n\nWhether for daily math or quick tasks, this app delivers accurate results every time.",
+                         "shortDescription":  "Simple, calculator with dark mode and history."
+                     },
+                     {
+                         "language":  "tr-TR",
+                         "title":  "Hesap Makinesi: Reklamsız",
+                         "fullDescription":  "Hesap Makinesi – Koyu Mod, Geçmiş ve Reklamsız\n\nSadelik için tasarlanmış güçlü bir hesaplama aracı. Reklamsız ve kullanıcı dostu arayüzü ile kesintisiz işlem yapın.\n\nÖzellikler:\n\nReklamsız: Sıfır reklamla akıcı deneyim.\n\nKoyu Mod: Göz yormayan şık tasarım.\n\nGeçmiş: Önceki hesaplamalarınızı takip edin.\n\nBasit ve Hızlı: Günlük kullanım için optimize edildi.\n\n%100 Ücretsiz: Gizli ücret veya uygulama içi satın alma yok.\n\nGünlük işlemleriniz için hızlı ve doğru sonuçlar sağlar.",
+                         "shortDescription":  "Reklamsız, koyu mod ve geçmiş özellikli, hızlı hesap makinesi."
+                     },
+                     {
+                         "language":  "es-ES",
+                         "title":  "Calculadora Sin Anuncios",
+                         "fullDescription":  "Calculadora – Modo Oscuro, Historial y Sin Anuncios\n\nDisfruta de una herramienta de cálculo potente y sencilla. Con una interfaz limpia y sin anuncios, podrás realizar tus tareas sin interrupciones.\n\nCaracterísticas principales:\n\nSin Anuncios: Una experiencia fluida con cero publicidad.\n\nModo Oscuro: Diseño elegante que cuida tu vista.\n\nHistorial: Accede rápidamente a tus cálculos anteriores.\n\nSimple y Rápida: Optimizada para la eficiencia diaria.\n\n100% Gratis: Sin cargos ocultos.",
+                         "shortDescription":  "Calculadora rápida con modo oscuro e historial. Sin publicidad."
+                     },
+                     {
+                         "language":  "zh-HK",
+                         "title":  "计算器：无广告",
+                         "fullDescription":  "计算器 – 深色模式、历史记录与无广告\n\n体验专为简洁而设计的强大计算工具。完全无广告干扰，让您专注计算。\n\n主要功能：\n\n无广告： 零广告打扰，使用更流畅。\n\n深色模式： 时尚的深色主题，保护视力。\n\n历史记录： 轻松查看之前的计算结果。\n\n简单快捷： 针对日常效率优化，响应迅速。\n\n100% 免费： 无隐藏费用。",
+                         "shortDescription":  "简洁无广告的计算器，支持深色模式和历史记录。"
+                     },
+                     {
+                         "language":  "hi-IN",
+                         "title":  "कैलकुलेटर: विज्ञापन-मुक्त",
+                         "fullDescription":  "कैलकुलेटर – डार्क मोड, हिस्ट्री और विज्ञापन-मुक्त\n\nसादगी के लिए डिज़ाइन किए गए एक शक्तिशाली कैलकुलेटर का अनुभव करें। बिना किसी विज्ञापन के, आप बिना किसी रुकावट के गणना कर सकते हैं।\n\nमुख्य विशेषताएं:\n\nविज्ञापन-मुक्त: शून्य विज्ञापनों के साथ एक सहज अनुभव।\n\nडार्क मोड: आंखों के लिए आरामदायक डार्क थीम।\n\nहिस्ट्री: अपनी पिछली गणनाओं को आसानी से ट्रैक करें।\n\nसरल और तेज़: दैनिक उपयोग के लिए गति के साथ अनुकूलित।\n\n100% मुफ्त: कोई छिपी हुई फीस या खरीदारी नहीं।",
+                         "shortDescription":  "डार्क मोड और हिस्ट्री के साथ सरल, विज्ञापन-मुक्त कैलकुलेटर।"
+                     }
+                 ],
+    "images":  [
+                   {
+                       "lang":  "en-US",
+                       "type":  "icon",
+                       "id":  "12440498864882523171",
+                       "url":  "https://lh3.googleusercontent.com/fGl0aTmkn7NQD1xvw4hTcC5FyCv0NPHigvBuCcGRFVJzHzMOtr18LnwDSv-ZQbcyaabTcz1yCBl_45HMV8nc",
+                       "sha256":  "5ea01464e403daa30805c455134ee7e153ee8475fd0abbfde3519489154e5036"
+                   },
+                   {
+                       "lang":  "en-US",
+                       "type":  "featureGraphic",
+                       "id":  "8784892189242947559",
+                       "url":  "https://lh3.googleusercontent.com/86q9uJB91u41aRkxGX_vUpvMbaxDtM08lpjzDpx4wWvUZiK0bvdDPocGuBIlKV6L-HhjQOH4_x4Pn1RYiBePZpo",
+                       "sha256":  "37b6ad50fd58f6371257870b19072300ba499c754eb9f9baf38f75c00322a91b"
+                   },
+                   {
+                       "lang":  "en-US",
+                       "type":  "phoneScreenshots",
+                       "id":  "5874802688080665594",
+                       "url":  "https://lh3.googleusercontent.com/GzyXZ0HecLdngAFESbSNHmcf68hWXuITAgxBZFBGEqzAoqglvcGrP1EfwXAZwoOdeoa3SozG8MxYQvau17cfvQ",
+                       "sha256":  "55f7fad3b7398fb5e1b1b37f365fae4a6439cf9dd9e89cbee8a7eb202b2155e7"
+                   },
+                   {
+                       "lang":  "en-US",
+                       "type":  "phoneScreenshots",
+                       "id":  "11408537541190499344",
+                       "url":  "https://lh3.googleusercontent.com/HmgDeaoo59gpZR6QRe16xesN_GqYuJuQZ3Qa-IMO1BmdN-VetTDizgFvt2oDTy068eJmXd-M9cigsa1SoxdgFNc",
+                       "sha256":  "d1e4bde65da4da29b4b8c4428fb470c1f57b63050ebab00fb3cfc88d355dd535"
+                   },
+                   {
+                       "lang":  "en-US",
+                       "type":  "sevenInchScreenshots",
+                       "id":  "1033467642405487177",
+                       "url":  "https://lh3.googleusercontent.com/I-10lYWdfE3DuGCvMVoqiYsW544QQuX5ToUez-E0nF55KO4FDaZCq5KgTmJYfJR-cBgT6OdXxrqavQC0i9A-",
+                       "sha256":  "189b802d040daa754f69f456e10a526b0317e531950aee123f1045609c65837d"
+                   },
+                   {
+                       "lang":  "en-US",
+                       "type":  "sevenInchScreenshots",
+                       "id":  "7351353489625378384",
+                       "url":  "https://lh3.googleusercontent.com/5KklnJJBDRGxk6s8wUTz4kCVgtuiFpOCes2xazUfFCHZwtgME6VZv9a3EIBdxitepn0bi4cAghngTXMrXKAvkqA",
+                       "sha256":  "5c11a07361144d62fdd18f715b60dc54365a7e714f8e4f498717b2af27181ef8"
+                   },
+                   {
+                       "lang":  "en-US",
+                       "type":  "sevenInchScreenshots",
+                       "id":  "404401787714426059",
+                       "url":  "https://lh3.googleusercontent.com/-eq3W175CvEdS9OX8jJqYfG2P3uAXr0IM5srUtnnAtZMCY4pMvQYqO3ytFPT8UrmeYIy7DlOWpET6Kg6BnpQSTo",
+                       "sha256":  "bed14e98aba6b55c9dc6b65a04b8970f6921c7381ab7c27a8b6cf6d31ac1a503"
+                   },
+                   {
+                       "lang":  "en-US",
+                       "type":  "sevenInchScreenshots",
+                       "id":  "6224941789633581589",
+                       "url":  "https://lh3.googleusercontent.com/HDlO5tNjfYs3vBul5Jc8502ejnHUmZsL-DTl4WfDivTQ3MAO1BbeoqdKnAuAZwUdGfY-gDUXydb9_mbRwWhplw",
+                       "sha256":  "a4ad668395b98449ae4e2278495608d44caef6dd393ec74ff745992f13e39405"
+                   },
+                   {
+                       "lang":  "en-US",
+                       "type":  "tenInchScreenshots",
+                       "id":  "1033467642405487177",
+                       "url":  "https://lh3.googleusercontent.com/I-10lYWdfE3DuGCvMVoqiYsW544QQuX5ToUez-E0nF55KO4FDaZCq5KgTmJYfJR-cBgT6OdXxrqavQC0i9A-",
+                       "sha256":  "189b802d040daa754f69f456e10a526b0317e531950aee123f1045609c65837d"
+                   },
+                   {
+                       "lang":  "en-US",
+                       "type":  "tenInchScreenshots",
+                       "id":  "7351353489625378384",
+                       "url":  "https://lh3.googleusercontent.com/5KklnJJBDRGxk6s8wUTz4kCVgtuiFpOCes2xazUfFCHZwtgME6VZv9a3EIBdxitepn0bi4cAghngTXMrXKAvkqA",
+                       "sha256":  "5c11a07361144d62fdd18f715b60dc54365a7e714f8e4f498717b2af27181ef8"
+                   },
+                   {
+                       "lang":  "en-US",
+                       "type":  "tenInchScreenshots",
+                       "id":  "404401787714426059",
+                       "url":  "https://lh3.googleusercontent.com/-eq3W175CvEdS9OX8jJqYfG2P3uAXr0IM5srUtnnAtZMCY4pMvQYqO3ytFPT8UrmeYIy7DlOWpET6Kg6BnpQSTo",
+                       "sha256":  "bed14e98aba6b55c9dc6b65a04b8970f6921c7381ab7c27a8b6cf6d31ac1a503"
+                   },
+                   {
+                       "lang":  "en-US",
+                       "type":  "tenInchScreenshots",
+                       "id":  "6224941789633581589",
+                       "url":  "https://lh3.googleusercontent.com/HDlO5tNjfYs3vBul5Jc8502ejnHUmZsL-DTl4WfDivTQ3MAO1BbeoqdKnAuAZwUdGfY-gDUXydb9_mbRwWhplw",
+                       "sha256":  "a4ad668395b98449ae4e2278495608d44caef6dd393ec74ff745992f13e39405"
+                   }
+               ],
+    "tracks":  [
+                   {
+                       "track":  "production",
+                       "releases":  [
+                                        {
+                                            "name":  "14 (1.2.0)",
+                                            "versionCodes":  [
+                                                                 "14"
+                                                             ],
+                                            "releaseNotes":  [
+                                                                 {
+                                                                     "language":  "en-US",
+                                                                     "text":  "• Scientific keys: √, x², xʸ, 1/x, π\n• Colour themes: unlock new themes for good by watching a rewarded ad\n• Long-press a result or history row to copy it; clear history in one go\n• Optional key vibration\n• A short monthly question to help shape the app\n• Fixes for landscape, large text and very large numbers\n• Faster start-up"
+                                                                 },
+                                                                 {
+                                                                     "language":  "es-ES",
+                                                                     "text":  "• Teclas científicas: √, x², xʸ, 1/x, π\n• Temas de color: desbloquea nuevos temas para siempre viendo un anuncio con recompensa\n• Mantén pulsado un resultado o una fila del historial para copiarlo; borra el historial de una vez\n• Vibración opcional de las teclas\n• Una breve pregunta mensual para mejorar la app\n• Correcciones para pantalla horizontal, texto grande y números muy grandes\n• Inicio más rápido"
+                                                                 },
+                                                                 {
+                                                                     "language":  "hi-IN",
+                                                                     "text":  "• वैज्ञानिक बटन: √, x², xʸ, 1/x, π\n• रंग थीम: रिवॉर्ड विज्ञापन देखकर नई थीम हमेशा के लिए अनलॉक करें\n• परिणाम या इतिहास की पंक्ति को कॉपी करने के लिए देर तक दबाएँ; पूरा इतिहास एक बार में मिटाएँ\n• बटनों के लिए वैकल्पिक कंपन\n• ऐप को बेहतर बनाने के लिए एक छोटा मासिक सवाल\n• लैंडस्केप, बड़े टेक्स्ट और बहुत बड़ी संख्याओं के लिए सुधार\n• तेज़ शुरुआत"
+                                                                 },
+                                                                 {
+                                                                     "language":  "tr-TR",
+                                                                     "text":  "• Bilimsel tuşlar: √, x², xʸ, 1/x, π\n• Renk temaları: ödüllü reklamı izleyerek yeni temaları kalıcı olarak açın\n• Sonucu ya da geçmiş satırını uzun basarak kopyalayın, geçmişi tek seferde temizleyin\n• İsteğe bağlı tuş titreşimi\n• Uygulamayı birlikte geliştirmek için kısa aylık soru\n• Yatay ekran, büyük yazı ve çok büyük sayılar için düzeltmeler\n• Daha hızlı açılış"
+                                                                 },
+                                                                 {
+                                                                     "language":  "zh-HK",
+                                                                     "text":  "• 科學按鍵：√、x²、xʸ、1/x、π\n• 顏色主題：觀看獎勵廣告即可永久解鎖新主題\n• 長按結果或歷史記錄即可複製；可一次清除全部歷史\n• 可選的按鍵震動\n• 每月一條簡短問題，幫助我們改進應用程式\n• 修正橫向畫面、大字體及極大數字的顯示問題\n• 啟動更快"
+                                                                 }
+                                                             ],
+                                            "status":  "completed"
+                                        }
+                                    ]
+                   },
+                   {
+                       "track":  "beta",
+                       "releases":  [
+                                        {
+                                            "name":  "15 (1.2.1)",
+                                            "versionCodes":  [
+                                                                 "15"
+                                                             ],
+                                            "releaseNotes":  [
+                                                                 {
+                                                                     "language":  "en-US",
+                                                                     "text":  "• More accurate results: 1÷3×3 is now exactly 1\n• Long-press the app icon for History and Feedback shortcuts\n• Feedback written offline is sent when you\u0027re back online\n• Security and privacy improvements"
+                                                                 },
+                                                                 {
+                                                                     "language":  "es-ES",
+                                                                     "text":  "• Resultados más precisos: 1÷3×3 ahora es exactamente 1\n• Mantén pulsado el icono para abrir Historial o Comentarios\n• Los comentarios escritos sin conexión se envían al recuperar internet\n• Mejoras de seguridad y privacidad"
+                                                                 },
+                                                                 {
+                                                                     "language":  "hi-IN",
+                                                                     "text":  "• ज़्यादा सटीक नतीजे: 1÷3×3 अब ठीक 1 है\n• ऐप आइकन को देर तक दबाकर इतिहास और प्रतिक्रिया के शॉर्टकट खोलें\n• ऑफ़लाइन लिखी गई प्रतिक्रिया इंटरनेट आने पर भेजी जाती है\n• सुरक्षा और गोपनीयता में सुधार"
+                                                                 },
+                                                                 {
+                                                                     "language":  "tr-TR",
+                                                                     "text":  "• Daha doğru sonuçlar: 1÷3×3 artık tam 1\n• Simgeye uzun basınca Geçmiş ve Geri Bildirim kısayolları\n• İnternet yokken yazdığınız geri bildirim, bağlantı gelince gönderilir\n• Güvenlik ve gizlilik iyileştirmeleri"
+                                                                 },
+                                                                 {
+                                                                     "language":  "zh-HK",
+                                                                     "text":  "• 計算結果更準確：1÷3×3 現在正好等於 1\n• 長按應用程式圖示，即可快速開啟歷史記錄和意見回饋\n• 離線時填寫的意見回饋會在恢復連線後傳送\n• 安全性與私隱改進"
+                                                                 }
+                                                             ],
+                                            "status":  "draft"
+                                        },
+                                        {
+                                            "name":  "14 (1.2.0)",
+                                            "versionCodes":  [
+                                                                 "14"
+                                                             ],
+                                            "releaseNotes":  [
+                                                                 {
+                                                                     "language":  "en-US",
+                                                                     "text":  "• Scientific keys: √, x², xʸ, 1/x, π\n• Colour themes: unlock new themes for good by watching a rewarded ad\n• Long-press a result or history row to copy it; clear history in one go\n• Optional key vibration\n• A short monthly question to help shape the app\n• Fixes for landscape, large text and very large numbers\n• Faster start-up"
+                                                                 },
+                                                                 {
+                                                                     "language":  "es-ES",
+                                                                     "text":  "• Teclas científicas: √, x², xʸ, 1/x, π\n• Temas de color: desbloquea nuevos temas para siempre viendo un anuncio con recompensa\n• Mantén pulsado un resultado o una fila del historial para copiarlo; borra el historial de una vez\n• Vibración opcional de las teclas\n• Una breve pregunta mensual para mejorar la app\n• Correcciones para pantalla horizontal, texto grande y números muy grandes\n• Inicio más rápido"
+                                                                 },
+                                                                 {
+                                                                     "language":  "hi-IN",
+                                                                     "text":  "• वैज्ञानिक बटन: √, x², xʸ, 1/x, π\n• रंग थीम: रिवॉर्ड विज्ञापन देखकर नई थीम हमेशा के लिए अनलॉक करें\n• परिणाम या इतिहास की पंक्ति को कॉपी करने के लिए देर तक दबाएँ; पूरा इतिहास एक बार में मिटाएँ\n• बटनों के लिए वैकल्पिक कंपन\n• ऐप को बेहतर बनाने के लिए एक छोटा मासिक सवाल\n• लैंडस्केप, बड़े टेक्स्ट और बहुत बड़ी संख्याओं के लिए सुधार\n• तेज़ शुरुआत"
+                                                                 },
+                                                                 {
+                                                                     "language":  "tr-TR",
+                                                                     "text":  "• Bilimsel tuşlar: √, x², xʸ, 1/x, π\n• Renk temaları: ödüllü reklamı izleyerek yeni temaları kalıcı olarak açın\n• Sonucu ya da geçmiş satırını uzun basarak kopyalayın, geçmişi tek seferde temizleyin\n• İsteğe bağlı tuş titreşimi\n• Uygulamayı birlikte geliştirmek için kısa aylık soru\n• Yatay ekran, büyük yazı ve çok büyük sayılar için düzeltmeler\n• Daha hızlı açılış"
+                                                                 },
+                                                                 {
+                                                                     "language":  "zh-HK",
+                                                                     "text":  "• 科學按鍵：√、x²、xʸ、1/x、π\n• 顏色主題：觀看獎勵廣告即可永久解鎖新主題\n• 長按結果或歷史記錄即可複製；可一次清除全部歷史\n• 可選的按鍵震動\n• 每月一條簡短問題，幫助我們改進應用程式\n• 修正橫向畫面、大字體及極大數字的顯示問題\n• 啟動更快"
+                                                                 }
+                                                             ],
+                                            "status":  "completed"
+                                        }
+                                    ]
+                   },
+                   {
+                       "track":  "alpha"
+                   },
+                   {
+                       "track":  "internal"
+                   }
+               ]
+}

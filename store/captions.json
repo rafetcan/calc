@@ -1,0 +1,212 @@
+{
+ "en-US": {
+  "title": "Calculator: History & Themes",
+  "captions": [
+   "See the result as you type",
+   "Scientific keys at hand",
+   "Reuse past calculations",
+   "Easy on the eyes at night",
+   "Pick your color"
+  ]
+ },
+ "tr-TR": {
+  "title": "Hesap Makinesi: Geçmiş, Tema",
+  "captions": [
+   "Yazarken sonucu görün",
+   "Bilimsel tuşlar elinizin altında",
+   "Geçmiş işlemleri yeniden kullanın",
+   "Gece gözü yormayan koyu mod",
+   "Renginizi seçin"
+  ]
+ },
+ "es-ES": {
+  "title": "Calculadora: historial y temas",
+  "captions": [
+   "El resultado, mientras escribes",
+   "Teclas científicas a mano",
+   "Reutiliza cálculos anteriores",
+   "Modo oscuro para la noche",
+   "Elige tu color"
+  ]
+ },
+ "zh-CN": {
+  "title": "计算器：历史记录与主题",
+  "captions": [
+   "边输入边看结果",
+   "常用科学计算按键",
+   "随时调用历史记录",
+   "夜间使用更舒适",
+   "选择您喜欢的颜色"
+  ]
+ },
+ "zh-TW": {
+  "title": "計算機：歷史記錄與主題",
+  "captions": [
+   "邊輸入邊看結果",
+   "常用科學計算按鍵",
+   "隨時取用歷史記錄",
+   "夜間使用更舒適",
+   "選擇您喜歡的顏色"
+  ]
+ },
+ "zh-HK": {
+  "title": "計算機：歷史記錄與主題",
+  "captions": [
+   "邊輸入邊看結果",
+   "常用科學計算按鍵",
+   "隨時取用歷史記錄",
+   "夜間使用更舒適",
+   "選擇您喜歡的顏色"
+  ]
+ },
+ "hi-IN": {
+  "title": "कैलकुलेटर: इतिहास और थीम",
+  "captions": [
+   "लिखते ही नतीजा देखें",
+   "साइंटिफ़िक बटन हमेशा पास",
+   "पुराने हिसाब दोबारा इस्तेमाल करें",
+   "रात में आँखों को आराम",
+   "अपना रंग चुनें"
+  ]
+ },
+ "ar": {
+  "title": "الآلة الحاسبة: سجل ومظاهر",
+  "captions": [
+   "النتيجة أثناء الكتابة",
+   "أزرار علمية في متناولك",
+   "سجل يعيد استخدام عملياتك",
+   "مظهر داكن مريح ليلًا",
+   "اختر لونك"
+  ]
+ },
+ "fr-FR": {
+  "title": "Calculatrice : historique",
+  "captions": [
+   "Le résultat pendant la saisie",
+   "Les touches scientifiques à portée",
+   "Réutilisez vos calculs",
+   "Un mode sombre pour le soir",
+   "Choisissez votre couleur"
+  ]
+ },
+ "bn-BD": {
+  "title": "ক্যালকুলেটর: হিস্ট্রি ও থিম",
+  "captions": [
+   "লেখার সময়ই ফলাফল",
+   "হাতের কাছে সায়েন্টিফিক বোতাম",
+   "আগের হিসাব আবার ব্যবহার করুন",
+   "রাতে চোখের আরাম",
+   "পছন্দের রং বেছে নিন"
+  ]
+ },
+ "pt-BR": {
+  "title": "Calculadora: histórico e temas",
+  "captions": [
+   "O resultado enquanto você digita",
+   "Teclas científicas à mão",
+   "Reutilize cálculos anteriores",
+   "Modo escuro para a noite",
+   "Escolha sua cor"
+  ]
+ },
+ "id": {
+  "title": "Kalkulator: Riwayat & Tema",
+  "captions": [
+   "Lihat hasil saat mengetik",
+   "Tombol ilmiah siap pakai",
+   "Pakai lagi hitungan lama",
+   "Nyaman di mata saat malam",
+   "Pilih warna Anda"
+  ]
+ },
+ "ur": {
+  "title": "کیلکولیٹر: ہسٹری اور تھیمز",
+  "captions": [
+   "لکھتے ہی نتیجہ دیکھیں",
+   "سائنسی بٹن ہر وقت سامنے",
+   "پرانے حسابات دوبارہ استعمال کریں",
+   "رات میں آنکھوں کو آرام",
+   "اپنا رنگ چنیں"
+  ]
+ },
+ "ru-RU": {
+  "title": "Калькулятор: история и темы",
+  "captions": [
+   "Результат во время ввода",
+   "Научные клавиши под рукой",
+   "Возвращайтесь к расчётам",
+   "Тёмный режим для вечера",
+   "Выберите свой цвет"
+  ]
+ },
+ "de-DE": {
+  "title": "Taschenrechner: Verlauf & Stil",
+  "captions": [
+   "Das Ergebnis schon beim Tippen",
+   "Wissenschaftliche Tasten griffbereit",
+   "Rechnungen wiederverwenden",
+   "Angenehm für die Augen am Abend",
+   "Wähle deine Farbe"
+  ]
+ },
+ "ja-JP": {
+  "title": "電卓：履歴とカラーテーマ",
+  "captions": [
+   "入力しながら結果を確認",
+   "よく使う関数キー",
+   "履歴からすぐに再利用",
+   "夜も見やすいダークモード",
+   "好きな色を選べる"
+  ]
+ },
+ "vi": {
+  "title": "Máy tính: Lịch sử & Chủ đề",
+  "captions": [
+   "Xem kết quả ngay khi nhập",
+   "Phím khoa học trong tầm tay",
+   "Dùng lại phép tính cũ",
+   "Dịu mắt khi trời tối",
+   "Chọn màu bạn thích"
+  ]
+ },
+ "ko-KR": {
+  "title": "계산기: 계산 기록과 색상 테마",
+  "captions": [
+   "입력하면서 결과 확인",
+   "자주 쓰는 공학용 키",
+   "지난 계산 다시 사용",
+   "밤에도 편안한 어두운 모드",
+   "원하는 색상 선택"
+  ]
+ },
+ "it-IT": {
+  "title": "Calcolatrice: cronologia, temi",
+  "captions": [
+   "Il risultato mentre scrivi",
+   "Tasti scientifici a portata di mano",
+   "Riutilizza i calcoli precedenti",
+   "Tema scuro per la sera",
+   "Scegli il tuo colore"
+  ]
+ },
+ "th": {
+  "title": "เครื่องคิดเลข: ประวัติและธีม",
+  "captions": [
+   "เห็นผลลัพธ์ขณะพิมพ์",
+   "ปุ่มวิทยาศาสตร์พร้อมใช้",
+   "นำการคำนวณเดิมมาใช้ซ้ำ",
+   "โหมดมืดสบายตา",
+   "เลือกสีที่ชอบ"
+  ]
+ },
+ "pl-PL": {
+  "title": "Kalkulator: historia i motywy",
+  "captions": [
+   "Wynik podczas wpisywania",
+   "Klawisze naukowe pod ręką",
+   "Użyj obliczeń ponownie",
+   "Tryb ciemny na wieczór",
+   "Wybierz swój kolor"
+  ]
+ }
+}

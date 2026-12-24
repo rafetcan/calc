@@ -85,7 +85,7 @@ Mağaza sayfası (kod gerektirmez): "zorla reklam yok" vurgusu. "Reklamsız" den
 Her ay (ayın ilk haftası):
 1. **Önceki ayın oylarını say:** destek panelinde `calculator_feedback` içinde `[anket <önceki id>]` ile başlayan kayıtlar. `<id> <seçenek>` başına adet; `other:` ile başlayanları ayrıca oku.
 2. **Kazananı plana yaz:** en çok oy alan tek özellik bir sonraki sürüm başlığına girer. Hata ve hız sorunları her zaman öne geçer; güçlü bir istek yoksa o ay güncelleme şart değil.
-3. **Yeni soruyu hazırla:** kazanan ve yapılmış olan seçenekleri çıkar, yerine "Sonraya" ya da geri bildirimden yenilerini koy. 2–5 seçenek; her birinde en az `en`, tercihen 5 dil.
+3. **Yeni soruyu hazırla:** kazanan ve yapılmış olan seçenekleri çıkar, yerine "Sonraya" ya da geri bildirimden yenilerini koy. 2–5 seçenek; her birinde en az `en`, tercihen 20 dil (eksik dil İngilizce görür).
 4. **`id`'yi değiştir** (`2027-02` gibi, ay ay) ve Remote Config'de `calc_poll` değerini güncelleyip yayınla. Soruyu kapatmak için değeri boş bırak.
 5. **Güncelleme çıkınca:** "Yenilikler" metninde kazanan özellik için "Sizin oylarınızla eklendi" yaz.
 
@@ -106,5 +106,5 @@ Kurallar (kodda sabit, `PollService`): en az 7 gündür ve 3 ayrı günde kullan
 - ~~UMP / GDPR rıza akışı~~ ✅ (1.2.0+14, kodda). ~~AdMob GDPR mesajı~~ ✅ 2026-12-16: "Hesap Makinesi AB Onay" yayında (İngilizce + de, fr, es, it, nl, pl, pt-PT; "İzin vermeyin" tüm ülkelerde açık). Akide Blok: Block Puzzle, Bedtime Stories for Kids ve BMI'de de AB mesajı yok.
 - App Check: ~~calc'ı Play Integrity ile kaydet~~ ✅ 2026-12-16 (Play imza SHA-256). **Zorunlu kılma (Enforce) açık değil:** `feedback-appss` paylaşılan proje; Firestore için Enforce yalnızca o projeye yazan diğer uygulamalar da App Check gönderir hale gelince açılmalı, yoksa onların geri bildirimi kesilir. Metrikler bölümünden doğrulanmamış istek oranına bakılarak karar verilir.
 - **Firebase API anahtarı:** Android anahtarı zaten 26 Firebase API'siyle sınırlı; uygulama kısıtı (paket + SHA-1) bilerek eklenmedi. Anahtarı calc, Stories And Tales ve WorkTime paylaşıyor; eksik parmak izi (upload/debug imzalı APK'lar dahil) üçünün de Firebase çağrılarını keser. Asıl koruma App Check.
-- **Gizlilik politikası:** güncel metin `site/privacy-policy.html` (2026-12-16; Analytics çıkarıldı, App Check/Remote Config, AB onay formu ve aylık soru eklendi). Sunucuda `akidesoft.com/calc/privacy-policy.html` yerine elle yüklenecek.
+- **Gizlilik politikası:** güncel metin `site/privacy-policy.html` (2026-12-16; Analytics çıkarıldı, App Check/Remote Config, AB onay formu ve aylık soru eklendi). 16 Aralık metni yayında. 2026-12-21: şifreli Android yedeğini anlatan bir cümle eklendi; bu hali `akidesoft.com/calc/privacy-policy.html` yerine elle yüklenecek.
 - Firebase projesinde Analytics kapalı; tanıtım olayları sayılmıyor, ölçüm Play bağlantısındaki `referrer` ile yapılıyor.

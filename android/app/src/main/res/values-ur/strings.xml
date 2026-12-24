@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">کیلکولیٹر</string>
+    <string name="shortcut_calculator">کیلکولیٹر</string>
+    <string name="shortcut_calculator_long">کیلکولیٹر کھولیں</string>
+    <string name="shortcut_history">ہسٹری</string>
+    <string name="shortcut_history_long">حساب کی ہسٹری دیکھیں</string>
+    <string name="shortcut_feedback">فیڈبیک</string>
+    <string name="shortcut_feedback_long">فیڈبیک بھیجیں</string>
+</resources>

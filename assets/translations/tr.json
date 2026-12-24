@@ -49,6 +49,7 @@
         "email": "E-posta (isteğe bağlı)",
         "submit": "Gönder",
         "success": "Geri bildiriminiz için teşekkürler!",
+        "queued": "Şu an bağlantı yok. Mesajınız internet gelince gönderilecek",
         "error": {
             "message_required": "Lütfen bir mesaj girin",
             "wait": "Lütfen bir dakika sonra tekrar deneyin",
@@ -75,6 +76,7 @@
         "choose_option": "Nasıl destek olmak istersiniz?",
         "purchase": "Satın Al",
         "thank_you": "Desteğiniz için teşekkürler!",
+        "purchase_error": "Satın alma tamamlanamadı. Lütfen daha sonra tekrar deneyin",
         "ad_error": "Reklam yüklenemedi. Lütfen daha sonra tekrar deneyin.",
         "akidesoft_apps": "AkideSoft Uygulamaları",
         "app_stories": "Hikayeler ve Masallar",
@@ -95,7 +97,7 @@
     "themes": {
         "title": "Renk temaları",
         "offer_title": "{name} temasını aç",
-        "offer_body": "Kısa bir reklamı sonuna kadar izle, {name} teması kalıcı olarak açılsın.",
+        "offer_body": "Kısa bir reklamı sonuna kadar izleyin, {name} teması kalıcı olarak açılsın.",
         "watch": "Reklamı izle",
         "not_now": "Vazgeç",
         "unlocked": "{name} teması açıldı",

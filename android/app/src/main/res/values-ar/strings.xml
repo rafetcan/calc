@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الآلة الحاسبة</string>
+    <string name="shortcut_calculator">الآلة الحاسبة</string>
+    <string name="shortcut_calculator_long">فتح الآلة الحاسبة</string>
+    <string name="shortcut_history">السجل</string>
+    <string name="shortcut_history_long">عرض سجل العمليات</string>
+    <string name="shortcut_feedback">الملاحظات</string>
+    <string name="shortcut_feedback_long">إرسال ملاحظات</string>
+</resources>

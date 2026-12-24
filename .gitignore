@@ -28,3 +28,9 @@ doc/api/
 
 .flutter-plugins
 .flutter-plugins-dependencies
+
+# Üretilen mağaza görselleri (~100 MB): store/araclar/uret.py üretir, Play'de kayıtlıdır.
+store/*/phone/
+store/*/tablet/
+store/*/feature/
+store/onizleme*.png

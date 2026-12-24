@@ -24,7 +24,7 @@ class ExpressionEvaluator {
     if (parser._pos != parser._src.length) {
       throw const FormatException('Beklenmeyen karakter');
     }
-    return _check(value);
+    return _finite(round(_finite(value)));
   }
 
   /// Yarım yazılmış ifadeyi hesaplanabilir hale getirir: sondaki operatörleri
@@ -75,11 +75,11 @@ class ExpressionEvaluator {
     return str;
   }
 
-  static double _check(double value) {
-    if (value.isNaN || value.isInfinite) {
-      throw const FormatException('Tanımsız sonuç');
-    }
-    return round(value);
+  /// Toplama/çıkarma. Birbirini götüren sayılardan kalan kayan nokta artığı
+  /// (0.1+0.2-0.3 = 5e-17) sıfır sayılır.
+  static double _sum(double left, double right) {
+    final sum = _finite(left + right);
+    return sum.abs() < (left.abs() + right.abs()) * 2.3e-16 ? 0 : sum;
   }
 
   String? get _peek => _pos < _src.length ? _src[_pos] : null;
@@ -95,7 +95,7 @@ class ExpressionEvaluator {
       // Tek başına "b%": soldaki toplamın yüzdesi.
       final right =
           term.percent != null ? left * term.percent! / 100 : term.value;
-      left = _check(op == '+' ? left + right : left - right);
+      left = _sum(left, op == '+' ? right : -right);
     }
     return left;
   }
@@ -109,10 +109,10 @@ class ExpressionEvaluator {
       if (c == '*' || c == '/') {
         _pos++;
         final right = _parseFactor().value;
-        value = _check(c == '*' ? value * right : value / right);
+        value = _finite(c == '*' ? value * right : value / right);
       } else if (c == '(' || c == '√' || c == 'π' || _isDigit(c) || c == '.') {
         // Örtük çarpma: 2(3), (2)3, (2)(3), 2π, 2√9
-        value = _check(value * _parseFactor().value);
+        value = _finite(value * _parseFactor().value);
       } else {
         break;
       }
@@ -139,7 +139,7 @@ class ExpressionEvaluator {
       _pos++;
       count++;
       if (count == 1) percent = value;
-      value = round(value / 100);
+      value = value / 100;
     }
     return _Term(value, count == 1 ? percent : null);
   }
@@ -174,7 +174,7 @@ class ExpressionEvaluator {
     }
   }
 
-  /// [_check]'ten farkı: ara değer yuvarlanmaz, `√2²` tam 2 kalır.
+  /// Ara değerler yuvarlanmaz (`1/3*3` = 1); yalnızca sonuç yuvarlanır.
   static double _finite(double value) {
     if (value.isNaN || value.isInfinite) {
       throw const FormatException('Tanımsız sonuç');

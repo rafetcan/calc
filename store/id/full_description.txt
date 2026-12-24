@@ -1,0 +1,14 @@
+Kalkulator sederhana untuk hitungan sehari-hari. Tombol besar, angka mudah dibaca, dan hasil langsung terlihat saat Anda mengetik.
+
+FITUR
+• Operasi dasar, tanda kurung, dan persen: 200 + 5% = 210
+• Tombol ilmiah: √, x², xʸ, 1/x, dan π
+• Hasil muncul saat Anda mengetik
+• Riwayat 100 hitungan terakhir: ketuk untuk memakai lagi, tekan lama untuk menyalin
+• Mode terang dan gelap, serta tema warna
+• Angka mengikuti format wilayah Anda
+• Getaran tombol opsional
+• Tetap bisa menghitung tanpa internet
+
+IKLAN DAN PEMBELIAN
+Tidak ada iklan yang menyela hitungan Anda. Iklan hanya tampil jika Anda memilih menontonnya untuk membuka tema warna tambahan. Pembelian opsional tersedia untuk mendukung proyek ini.

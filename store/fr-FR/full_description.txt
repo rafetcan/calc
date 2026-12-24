@@ -1,0 +1,14 @@
+Une calculatrice simple pour les calculs du quotidien. De grandes touches, des chiffres lisibles et le résultat sous vos yeux pendant la saisie.
+
+FONCTIONS
+• Opérations de base, parenthèses et pourcentages : 200 + 5 % = 210
+• Touches scientifiques : √, x², xʸ, 1/x et π
+• Le résultat s’affiche pendant la saisie
+• Historique des 100 derniers calculs : touchez pour réutiliser, appuyez longuement pour copier
+• Modes clair et sombre, et thèmes de couleur
+• Les nombres suivent le format de votre région
+• Vibration des touches en option
+• Calcule sans connexion Internet
+
+ANNONCES ET ACHATS
+Aucune annonce n’interrompt vos calculs. Une annonce ne s’affiche que si vous choisissez de la regarder pour débloquer un thème de couleur supplémentaire. Un achat facultatif permet de soutenir le projet.

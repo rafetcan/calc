@@ -1,0 +1,14 @@
+Günlük hesaplar için sade bir hesap makinesi. Büyük tuşlar, okunaklı rakamlar ve siz yazarken görünen sonuç.
+
+ÖZELLİKLER
+• Dört işlem, parantez ve yüzde: 200 + %5 = 210
+• Bilimsel tuşlar: √, x², xʸ, 1/x ve π
+• Sonuç siz yazarken görünür
+• Son 100 işlemin geçmişi: dokunup yeniden kullanın, basılı tutup kopyalayın
+• Açık ve koyu mod, renk temaları
+• Sayılar bölgenizin biçiminde yazılır
+• İsteğe bağlı tuş titreşimi
+• İnternet olmadan da hesaplar
+
+REKLAM VE SATIN ALMA
+Hesap yaparken araya reklam girmez. Reklam yalnızca ek bir renk temasını açmak için siz izlemek isterseniz gösterilir. Dileyenler isteğe bağlı bir satın almayla projeyi destekleyebilir.

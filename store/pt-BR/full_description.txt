@@ -1,0 +1,14 @@
+Uma calculadora simples para as contas do dia a dia. Teclas grandes, números fáceis de ler e o resultado à vista enquanto você digita.
+
+RECURSOS
+• Operações básicas, parênteses e porcentagem: 200 + 5% = 210
+• Teclas científicas: √, x², xʸ, 1/x e π
+• O resultado aparece enquanto você digita
+• Histórico dos últimos 100 cálculos: toque para reutilizar, mantenha pressionado para copiar
+• Modo claro e escuro, além de temas de cores
+• Os números seguem o formato da sua região
+• Vibração das teclas opcional
+• Calcula sem conexão com a internet
+
+ANÚNCIOS E COMPRAS
+Nenhum anúncio interrompe seus cálculos. Um anúncio só aparece se você escolher assistir para desbloquear um tema de cor extra. Uma compra opcional permite apoiar o projeto.

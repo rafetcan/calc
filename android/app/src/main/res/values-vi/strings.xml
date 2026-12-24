@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Máy tính</string>
+    <string name="shortcut_calculator">Máy tính</string>
+    <string name="shortcut_calculator_long">Mở máy tính</string>
+    <string name="shortcut_history">Lịch sử</string>
+    <string name="shortcut_history_long">Xem lịch sử tính</string>
+    <string name="shortcut_feedback">Góp ý</string>
+    <string name="shortcut_feedback_long">Gửi góp ý</string>
+</resources>

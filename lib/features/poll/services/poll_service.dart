@@ -8,8 +8,12 @@ class PollOption {
   final String id;
   final Map<String, String> _labels;
 
-  /// Uygulama dilindeki metin; yoksa İngilizce.
-  String label(String languageCode) => _labels[languageCode] ?? _labels['en']!;
+  /// Uygulama dilindeki metin; yoksa İngilizce. [language] `tr` ya da
+  /// `zh-Hant` gibidir; Geleneksel Çince yoksa Basitleştirilmiş gösterilir.
+  String label(String language) =>
+      _labels[language] ??
+      _labels[language.split('-').first] ??
+      _labels['en']!;
 }
 
 /// Uzaktan (Remote Config `calc_poll`) gelen aylık soru:

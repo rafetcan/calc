@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">계산기</string>
+    <string name="shortcut_calculator">계산기</string>
+    <string name="shortcut_calculator_long">계산기 열기</string>
+    <string name="shortcut_history">기록</string>
+    <string name="shortcut_history_long">계산 기록 보기</string>
+    <string name="shortcut_feedback">의견</string>
+    <string name="shortcut_feedback_long">의견 보내기</string>
+</resources>

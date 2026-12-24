@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ক্যালকুলেটর</string>
+    <string name="shortcut_calculator">ক্যালকুলেটর</string>
+    <string name="shortcut_calculator_long">ক্যালকুলেটর খুলুন</string>
+    <string name="shortcut_history">হিস্ট্রি</string>
+    <string name="shortcut_history_long">হিসাবের হিস্ট্রি দেখুন</string>
+    <string name="shortcut_feedback">মতামত</string>
+    <string name="shortcut_feedback_long">মতামত পাঠান</string>
+</resources>

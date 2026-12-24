@@ -1,0 +1,83 @@
+{
+    "app": {
+        "title": "Kalkulator",
+        "settings": "Pengaturan",
+        "history": "Riwayat"
+    },
+    "calculator": {
+        "error": "Error"
+    },
+    "settings": {
+        "vibration": "Getaran tombol"
+    },
+    "history": {
+        "clear_confirm": "Hapus semua riwayat? Tindakan ini tidak dapat diurungkan.",
+        "clear": "Hapus riwayat",
+        "empty": "Riwayat kosong"
+    },
+    "feedback": {
+        "title": "Masukan",
+        "rate_on_play": "Beri nilai di Google Play",
+        "type": {
+            "bug": "Laporkan bug",
+            "feature": "Usulkan fitur",
+            "other": "Lainnya"
+        },
+        "message": "Pesan",
+        "submit": "Kirim",
+        "success": "Terima kasih atas masukan Anda!",
+        "queued": "Anda sedang offline. Pesan akan dikirim saat internet kembali",
+        "error": {
+            "message_required": "Tulis pesan terlebih dahulu",
+            "wait": "Coba lagi dalam satu menit",
+            "send_failed": "Gagal mengirim. Periksa koneksi internet, lalu coba lagi"
+        }
+    },
+    "common": {
+        "privacy": "Kebijakan Privasi",
+        "delete": "Hapus",
+        "locked": "Terkunci",
+        "ad_privacy": "Opsi privasi iklan",
+        "copied": "Disalin",
+        "cancel": "Batal"
+    },
+    "theme": {
+        "light": "Tema terang",
+        "dark": "Tema gelap"
+    },
+    "support": {
+        "thank_you": "Terima kasih atas dukungan Anda!",
+        "purchase_error": "Pembelian tidak dapat diselesaikan. Coba lagi nanti",
+        "ad_error": "Iklan tidak dapat dimuat. Coba lagi nanti.",
+        "akidesoft_apps": "Aplikasi AkideSoft",
+        "app_stories": "Cerita dan Dongeng",
+        "other_apps": "Aplikasi lainnya",
+        "support_section": "Dukungan",
+        "support_project": "Dukung proyek ini",
+        "already_supported": "Anda sudah mendukung proyek ini. Terima kasih!"
+    },
+    "promo": {
+        "new_app": "Lihat aplikasi baru kami: {name}",
+        "open": "Buka di Play",
+        "close": "Tutup"
+    },
+    "themes": {
+        "title": "Tema warna",
+        "offer_title": "Buka tema {name}",
+        "offer_body": "Tonton iklan singkat sampai selesai untuk membuka tema {name} selamanya.",
+        "watch": "Tonton iklan",
+        "not_now": "Nanti saja",
+        "unlocked": "Tema {name} terbuka",
+        "not_completed": "Tema belum terbuka: iklan tidak ditonton sampai selesai.",
+        "green": "Hijau",
+        "ocean": "Samudra",
+        "sunset": "Senja",
+        "violet": "Ungu",
+        "rose": "Mawar"
+    },
+    "poll": {
+        "question": "Apa yang kami tambahkan berikutnya? Pilih",
+        "other": "Usulkan hal lain",
+        "thanks": "Terima kasih, suara Anda sudah masuk!"
+    }
+}

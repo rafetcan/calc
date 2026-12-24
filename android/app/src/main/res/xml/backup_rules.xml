@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 ve öncesi: data_extraction_rules.xml ile aynı kural. -->
+<full-backup-content>
+    <include
+        domain="sharedpref"
+        path="FlutterSharedPreferences.xml"
+        requireFlags="clientSideEncryption" />
+</full-backup-content>

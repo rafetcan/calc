@@ -2,6 +2,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:calc/core/localization/app_locales.dart';
 import 'package:calc/core/services/theme_service.dart';
 import 'package:calc/features/calculator/models/calculation_history.dart';
 import 'package:calc/features/calculator/services/expression_evaluator.dart';
@@ -136,7 +137,7 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  test('yeni metinler 5 dilde de var', () {
+  test('yeni metinler 20 dilde de var', () {
     const keys = [
       'feedback.error.wait',
       'feedback.error.send_failed',
@@ -145,7 +146,7 @@ void main() {
       'common.locked',
       'common.ad_privacy',
     ];
-    for (final lang in ['tr', 'en', 'es', 'zh', 'hi']) {
+    for (final lang in AppLocales.supported.map((l) => l.toLanguageTag())) {
       final json =
           jsonDecode(File('assets/translations/$lang.json').readAsStringSync())
               as Map;

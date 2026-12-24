@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Taschenrechner</string>
+    <string name="shortcut_calculator">Taschenrechner</string>
+    <string name="shortcut_calculator_long">Rechner öffnen</string>
+    <string name="shortcut_history">Verlauf</string>
+    <string name="shortcut_history_long">Verlauf ansehen</string>
+    <string name="shortcut_feedback">Feedback</string>
+    <string name="shortcut_feedback_long">Feedback senden</string>
+</resources>

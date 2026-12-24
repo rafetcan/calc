@@ -1,0 +1,83 @@
+{
+    "app": {
+        "title": "Taschenrechner",
+        "settings": "Einstellungen",
+        "history": "Verlauf"
+    },
+    "calculator": {
+        "error": "Fehler"
+    },
+    "settings": {
+        "vibration": "Tastenvibration"
+    },
+    "history": {
+        "clear_confirm": "Gesamten Verlauf löschen? Das kann nicht rückgängig gemacht werden.",
+        "clear": "Verlauf löschen",
+        "empty": "Der Verlauf ist leer"
+    },
+    "feedback": {
+        "title": "Feedback",
+        "rate_on_play": "Bei Google Play bewerten",
+        "type": {
+            "bug": "Fehler melden",
+            "feature": "Funktion vorschlagen",
+            "other": "Sonstiges"
+        },
+        "message": "Nachricht",
+        "submit": "Senden",
+        "success": "Danke für dein Feedback!",
+        "queued": "Du bist offline. Deine Nachricht wird gesendet, sobald du wieder online bist",
+        "error": {
+            "message_required": "Bitte gib eine Nachricht ein",
+            "wait": "Bitte versuche es in einer Minute erneut",
+            "send_failed": "Senden fehlgeschlagen. Prüfe deine Internetverbindung und versuche es erneut"
+        }
+    },
+    "common": {
+        "privacy": "Datenschutzerklärung",
+        "delete": "Löschen",
+        "locked": "Gesperrt",
+        "ad_privacy": "Datenschutzoptionen für Werbung",
+        "copied": "Kopiert",
+        "cancel": "Abbrechen"
+    },
+    "theme": {
+        "light": "Helles Design",
+        "dark": "Dunkles Design"
+    },
+    "support": {
+        "thank_you": "Danke für deine Unterstützung!",
+        "purchase_error": "Der Kauf konnte nicht abgeschlossen werden. Bitte versuche es später erneut",
+        "ad_error": "Die Werbung konnte nicht geladen werden. Bitte versuche es später erneut.",
+        "akidesoft_apps": "Apps von AkideSoft",
+        "app_stories": "Geschichten und Märchen",
+        "other_apps": "Weitere Apps",
+        "support_section": "Unterstützen",
+        "support_project": "Projekt unterstützen",
+        "already_supported": "Du hast das Projekt bereits unterstützt. Danke!"
+    },
+    "promo": {
+        "new_app": "Entdecke unsere neue App: {name}",
+        "open": "In Google Play öffnen",
+        "close": "Schließen"
+    },
+    "themes": {
+        "title": "Farbdesigns",
+        "offer_title": "Design „{name}“ freischalten",
+        "offer_body": "Sieh dir eine kurze Werbung bis zum Ende an, um das Design „{name}“ dauerhaft freizuschalten.",
+        "watch": "Werbung ansehen",
+        "not_now": "Nicht jetzt",
+        "unlocked": "Design „{name}“ freigeschaltet",
+        "not_completed": "Design nicht freigeschaltet: Die Werbung wurde nicht bis zum Ende angesehen.",
+        "green": "Grün",
+        "ocean": "Ozean",
+        "sunset": "Sonnenuntergang",
+        "violet": "Violett",
+        "rose": "Rosé"
+    },
+    "poll": {
+        "question": "Was sollen wir als Nächstes hinzufügen? Stimm ab",
+        "other": "Etwas anderes vorschlagen",
+        "thanks": "Danke, deine Stimme ist da!"
+    }
+}

@@ -44,9 +44,14 @@ class HistoryService extends ChangeNotifier {
 
   void _loadHistory() {
     final historyJson = _prefs.getStringList(_historyKey) ?? [];
-    _history = historyJson
-        .map((item) => CalculationHistory.fromJson(jsonDecode(item)))
-        .toList();
+    _history = [];
+    for (final item in historyJson) {
+      try {
+        _history.add(CalculationHistory.fromJson(jsonDecode(item)));
+      } catch (_) {
+        // Bozuk kayıt atlanır; uygulamanın açılmasını engellemesin.
+      }
+    }
     notifyListeners();
   }
 

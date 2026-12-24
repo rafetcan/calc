@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">電卓</string>
+    <string name="shortcut_calculator">電卓</string>
+    <string name="shortcut_calculator_long">電卓を開く</string>
+    <string name="shortcut_history">履歴</string>
+    <string name="shortcut_history_long">計算の履歴を見る</string>
+    <string name="shortcut_feedback">フィードバック</string>
+    <string name="shortcut_feedback_long">フィードバックを送る</string>
+</resources>

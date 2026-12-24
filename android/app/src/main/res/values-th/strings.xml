@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">เครื่องคิดเลข</string>
+    <string name="shortcut_calculator">เครื่องคิดเลข</string>
+    <string name="shortcut_calculator_long">เปิดเครื่องคิดเลข</string>
+    <string name="shortcut_history">ประวัติ</string>
+    <string name="shortcut_history_long">ดูประวัติการคำนวณ</string>
+    <string name="shortcut_feedback">ความคิดเห็น</string>
+    <string name="shortcut_feedback_long">ส่งความคิดเห็น</string>
+</resources>

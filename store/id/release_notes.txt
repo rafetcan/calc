@@ -1,0 +1,4 @@
+• Aplikasi kini tersedia dalam 20 bahasa.
+• Bahasa aplikasi bisa dipilih di setelan Android (Android 13 dan yang lebih baru).
+• Teks menu tidak lagi terpotong di layar kecil.
+• Hasil lebih akurat: 1 ÷ 3 × 3 kini tepat 1.

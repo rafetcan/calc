@@ -1,0 +1,14 @@
+Una calcolatrice semplice per i conti di ogni giorno. Tasti grandi, numeri leggibili e il risultato in vista mentre scrivi.
+
+FUNZIONI
+• Operazioni di base, parentesi e percentuali: 200 + 5% = 210
+• Tasti scientifici: √, x², xʸ, 1/x e π
+• Il risultato appare mentre scrivi
+• Cronologia degli ultimi 100 calcoli: tocca per riutilizzare, tieni premuto per copiare
+• Tema chiaro e scuro, più temi colore
+• I numeri seguono il formato della tua regione
+• Vibrazione dei tasti facoltativa
+• Calcola senza connessione a Internet
+
+ANNUNCI E ACQUISTI
+Nessun annuncio interrompe i tuoi calcoli. Un annuncio compare solo se scegli di guardarlo per sbloccare un tema colore in più. Un acquisto facoltativo permette di sostenere il progetto.

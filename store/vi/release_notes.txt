@@ -1,0 +1,4 @@
+• Ứng dụng nay đã có 20 ngôn ngữ.
+• Bạn có thể chọn ngôn ngữ của ứng dụng trong phần cài đặt Android (Android 13 trở lên).
+• Chữ trong menu không còn bị cắt trên màn hình nhỏ.
+• Kết quả chính xác hơn: 1 ÷ 3 × 3 giờ bằng đúng 1.

@@ -1,0 +1,14 @@
+Ein übersichtlicher Taschenrechner für den Alltag. Große Tasten, gut lesbare Zahlen und das Ergebnis schon beim Tippen.
+
+FUNKTIONEN
+• Grundrechenarten, Klammern und Prozent: 200 + 5 % = 210
+• Wissenschaftliche Tasten: √, x², xʸ, 1/x und π
+• Das Ergebnis erscheint schon beim Tippen
+• Verlauf der letzten 100 Rechnungen: antippen zum Wiederverwenden, gedrückt halten zum Kopieren
+• Heller und dunkler Modus sowie Farbdesigns
+• Zahlen im Format deiner Region
+• Tastenvibration nach Wunsch
+• Rechnet ohne Internetverbindung
+
+WERBUNG UND KÄUFE
+Keine Werbung unterbricht deine Rechnungen. Werbung erscheint nur, wenn du sie selbst ansehen möchtest, um ein weiteres Farbdesign freizuschalten. Mit einem freiwilligen Kauf kannst du das Projekt unterstützen.

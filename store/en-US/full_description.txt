@@ -1,0 +1,14 @@
+A clean calculator for everyday math. Large keys, readable numbers, and the result right in front of you while you type.
+
+FEATURES
+• Basic operations, parentheses and percent: 200 + 5% = 210
+• Scientific keys: √, x², xʸ, 1/x and π
+• The result appears as you type
+• History of your last 100 calculations: tap to reuse, press and hold to copy
+• Light and dark mode, plus color themes
+• Numbers are shown in your region’s format
+• Optional key vibration
+• Calculates without an internet connection
+
+ADS AND PURCHASES
+No ads interrupt your calculations. The app shows an ad only if you choose to watch one to unlock an extra color theme. An optional purchase lets you support the project.

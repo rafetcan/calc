@@ -109,7 +109,7 @@ class _PollSheetState extends State<_PollSheet> {
 
   @override
   Widget build(BuildContext context) {
-    final language = Localizations.localeOf(context).languageCode;
+    final language = Localizations.localeOf(context).toLanguageTag();
     return SingleChildScrollView(
       padding: EdgeInsets.fromLTRB(
           16, 0, 16, 16 + MediaQuery.viewInsetsOf(context).bottom),

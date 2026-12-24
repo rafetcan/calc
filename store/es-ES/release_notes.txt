@@ -1,0 +1,4 @@
+• La aplicación ya está disponible en 20 idiomas.
+• Puedes elegir el idioma de la aplicación en los ajustes de Android (Android 13 o posterior).
+• Los textos del menú ya no se cortan en pantallas pequeñas.
+• Resultados más precisos: 1 ÷ 3 × 3 ahora da exactamente 1.

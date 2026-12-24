@@ -1,0 +1,83 @@
+{
+    "app": {
+        "title": "電卓",
+        "settings": "設定",
+        "history": "履歴"
+    },
+    "calculator": {
+        "error": "エラー"
+    },
+    "settings": {
+        "vibration": "キーの振動"
+    },
+    "history": {
+        "clear_confirm": "履歴をすべて削除しますか？この操作は元に戻せません。",
+        "clear": "履歴を消去",
+        "empty": "履歴はありません"
+    },
+    "feedback": {
+        "title": "フィードバック",
+        "rate_on_play": "Google Play で評価する",
+        "type": {
+            "bug": "不具合の報告",
+            "feature": "機能のリクエスト",
+            "other": "その他"
+        },
+        "message": "メッセージ",
+        "submit": "送信",
+        "success": "フィードバックをありがとうございます！",
+        "queued": "現在オフラインです。インターネットに接続すると送信されます",
+        "error": {
+            "message_required": "メッセージを入力してください",
+            "wait": "1分後にもう一度お試しください",
+            "send_failed": "送信できませんでした。インターネット接続を確認して、もう一度お試しください"
+        }
+    },
+    "common": {
+        "privacy": "プライバシーポリシー",
+        "delete": "削除",
+        "locked": "ロック中",
+        "ad_privacy": "広告のプライバシー設定",
+        "copied": "コピーしました",
+        "cancel": "キャンセル"
+    },
+    "theme": {
+        "light": "ライトテーマ",
+        "dark": "ダークテーマ"
+    },
+    "support": {
+        "thank_you": "ご支援ありがとうございます！",
+        "purchase_error": "購入を完了できませんでした。しばらくしてからもう一度お試しください",
+        "ad_error": "広告を読み込めませんでした。しばらくしてからもう一度お試しください。",
+        "akidesoft_apps": "AkideSoft のアプリ",
+        "app_stories": "おはなしと童話",
+        "other_apps": "その他のアプリ",
+        "support_section": "支援",
+        "support_project": "プロジェクトを支援",
+        "already_supported": "すでにご支援いただいています。ありがとうございます！"
+    },
+    "promo": {
+        "new_app": "新しいアプリのご紹介：{name}",
+        "open": "Play で開く",
+        "close": "閉じる"
+    },
+    "themes": {
+        "title": "カラーテーマ",
+        "offer_title": "「{name}」テーマを解除",
+        "offer_body": "短い広告を最後まで見ると、「{name}」テーマをずっと使えるようになります。",
+        "watch": "広告を見る",
+        "not_now": "今はしない",
+        "unlocked": "「{name}」テーマを解除しました",
+        "not_completed": "テーマは解除されませんでした。広告が最後まで再生されていません。",
+        "green": "グリーン",
+        "ocean": "オーシャン",
+        "sunset": "サンセット",
+        "violet": "バイオレット",
+        "rose": "ローズ"
+    },
+    "poll": {
+        "question": "次に追加してほしい機能は？ぜひ投票を",
+        "other": "ほかの案を書く",
+        "thanks": "投票ありがとうございます！"
+    }
+}

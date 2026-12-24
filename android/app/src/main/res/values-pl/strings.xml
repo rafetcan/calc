@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalkulator</string>
+    <string name="shortcut_calculator">Kalkulator</string>
+    <string name="shortcut_calculator_long">Otwórz kalkulator</string>
+    <string name="shortcut_history">Historia</string>
+    <string name="shortcut_history_long">Zobacz historię</string>
+    <string name="shortcut_feedback">Opinia</string>
+    <string name="shortcut_feedback_long">Wyślij opinię</string>
+</resources>

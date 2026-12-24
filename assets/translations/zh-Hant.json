@@ -1,0 +1,83 @@
+{
+    "app": {
+        "title": "計算機",
+        "settings": "設定",
+        "history": "歷史記錄"
+    },
+    "calculator": {
+        "error": "錯誤"
+    },
+    "settings": {
+        "vibration": "按鍵震動"
+    },
+    "history": {
+        "clear_confirm": "要刪除所有歷史記錄嗎？此操作無法復原。",
+        "clear": "清除歷史記錄",
+        "empty": "沒有歷史記錄"
+    },
+    "feedback": {
+        "title": "意見回饋",
+        "rate_on_play": "在 Google Play 上評分",
+        "type": {
+            "bug": "回報錯誤",
+            "feature": "功能建議",
+            "other": "其他"
+        },
+        "message": "訊息",
+        "submit": "傳送",
+        "success": "感謝您的意見回饋！",
+        "queued": "目前沒有網路連線。恢復連線後會自動傳送您的訊息",
+        "error": {
+            "message_required": "請輸入訊息",
+            "wait": "請於一分鐘後再試",
+            "send_failed": "無法傳送。請檢查網路連線後再試一次"
+        }
+    },
+    "common": {
+        "privacy": "隱私權政策",
+        "delete": "刪除",
+        "locked": "已鎖定",
+        "ad_privacy": "廣告隱私權選項",
+        "copied": "已複製",
+        "cancel": "取消"
+    },
+    "theme": {
+        "light": "淺色主題",
+        "dark": "深色主題"
+    },
+    "support": {
+        "thank_you": "感謝您的支持！",
+        "purchase_error": "無法完成購買，請稍後再試",
+        "ad_error": "無法載入廣告，請稍後再試。",
+        "akidesoft_apps": "AkideSoft 應用程式",
+        "app_stories": "故事與童話",
+        "other_apps": "其他應用程式",
+        "support_section": "支持我們",
+        "support_project": "支持這個專案",
+        "already_supported": "您已經支持過這個專案，謝謝！"
+    },
+    "promo": {
+        "new_app": "來看看我們的新應用程式：{name}",
+        "open": "在 Play 中開啟",
+        "close": "關閉"
+    },
+    "themes": {
+        "title": "色彩主題",
+        "offer_title": "解鎖「{name}」主題",
+        "offer_body": "完整觀看一段短廣告，即可永久解鎖「{name}」主題。",
+        "watch": "觀看廣告",
+        "not_now": "暫時不要",
+        "unlocked": "已解鎖「{name}」主題",
+        "not_completed": "主題未解鎖：廣告未看完。",
+        "green": "綠色",
+        "ocean": "海洋",
+        "sunset": "日落",
+        "violet": "紫羅蘭",
+        "rose": "玫瑰"
+    },
+    "poll": {
+        "question": "接下來該新增什麼？來投票",
+        "other": "提出其他建議",
+        "thanks": "謝謝，已收到您的投票！"
+    }
+}

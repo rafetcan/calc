@@ -7,6 +7,40 @@ ve bu proje [Semantic Versioning](https://semver.org/lang/tr/) kullanmaktadır.
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-22
+
+### Added
+- **15 yeni dil** (toplam 20): Geleneksel Çince, Arapça, Fransızca, Bengalce, Portekizce (Brezilya), Endonezce, Urduca, Rusça, Almanca, Japonca, Vietnamca, Korece, İtalyanca, Tayca, Lehçe. Uygulama adı ve kısayollar da çevrildi
+- Android 13 ve üstünde Ayarlar'dan uygulamaya özel dil seçimi
+- Arapça ve Urducada sağdan sola yerleşim; tuş takımı ve işlemler soldan sağa kalır
+
+### Changed
+- Tayvan, Hong Kong ve Makao'da Basitleştirilmiş yerine Geleneksel Çince
+- Telefonun ilk dili desteklenmiyorsa listesindeki sonraki desteklenen dil kullanılır
+- Hindistan ve Bangladeş biçimindeki telefonlarda sayı grupları 12,34,567
+- Geçmişteki tarih, dilin kendi sırasıyla yazılır
+- İspanyolca, Çince, Hintçe ve Türkçede bazı metinler düzeltildi
+
+### Fixed
+- Küçük ekranda ve büyük yazıda menü satırları taşmıyor
+
+## [1.2.1] - 2026-12-21
+
+### Security
+- Web sayfaları uygulamayı artık `calc://` adresiyle açamaz; yalnızca bilinen kısayol adresleri işlenir
+- Geçmiş ve ayarlar Google yedeğine yalnızca uçtan uca şifreliyse girer; Firebase kimlikleri ve sıradaki geri bildirimler yedeklenmez
+- CI iş akışı salt okunur; eylemler commit'e sabitlendi, üçüncü taraf Codecov yüklemesi kaldırıldı
+
+### Fixed
+- Ara adımlar yuvarlanmaz: `1÷3×3` artık 0,9999999999 yerine 1
+- Uygulama simgesine uzun basınca çıkan kısayollar (Geçmiş, Geri Bildirim) hiç görünmüyor ve çalışmıyordu
+- İnternet yokken geri bildirim formu sonsuza dek beklemez; mesajın bağlantı gelince gönderileceği söylenir
+- Satın alma hatasında teknik Türkçe metin yerine kullanıcının dilinde kısa mesaj; satın alma sürerken pencere kapatılırsa destek yine kaydedilir
+- Bozuk bir geçmiş kaydı uygulamanın açılmasını engellemez
+
+### Added
+- `feedback.queued`, `support.purchase_error` çevirileri (TR/EN/ZH/ES/HI)
+
 ## [1.2.0] - 2026-12-16
 
 ### Added

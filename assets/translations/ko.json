@@ -1,0 +1,83 @@
+{
+    "app": {
+        "title": "계산기",
+        "settings": "설정",
+        "history": "기록"
+    },
+    "calculator": {
+        "error": "오류"
+    },
+    "settings": {
+        "vibration": "키 진동"
+    },
+    "history": {
+        "clear_confirm": "모든 기록을 삭제할까요? 이 작업은 되돌릴 수 없어요.",
+        "clear": "기록 지우기",
+        "empty": "기록이 없어요"
+    },
+    "feedback": {
+        "title": "의견 보내기",
+        "rate_on_play": "Google Play에서 평가하기",
+        "type": {
+            "bug": "오류 신고",
+            "feature": "기능 제안",
+            "other": "기타"
+        },
+        "message": "메시지",
+        "submit": "보내기",
+        "success": "의견을 보내 주셔서 감사해요!",
+        "queued": "지금은 오프라인이에요. 인터넷에 연결되면 메시지를 보낼게요",
+        "error": {
+            "message_required": "메시지를 입력해 주세요",
+            "wait": "1분 후에 다시 시도해 주세요",
+            "send_failed": "보내지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요"
+        }
+    },
+    "common": {
+        "privacy": "개인정보 처리방침",
+        "delete": "삭제",
+        "locked": "잠김",
+        "ad_privacy": "광고 개인정보 보호 옵션",
+        "copied": "복사했어요",
+        "cancel": "취소"
+    },
+    "theme": {
+        "light": "밝은 테마",
+        "dark": "어두운 테마"
+    },
+    "support": {
+        "thank_you": "후원해 주셔서 감사해요!",
+        "purchase_error": "구매를 완료하지 못했어요. 나중에 다시 시도해 주세요",
+        "ad_error": "광고를 불러오지 못했어요. 나중에 다시 시도해 주세요.",
+        "akidesoft_apps": "AkideSoft 앱",
+        "app_stories": "이야기와 동화",
+        "other_apps": "다른 앱",
+        "support_section": "후원",
+        "support_project": "프로젝트 후원하기",
+        "already_supported": "이미 프로젝트를 후원하셨어요. 감사해요!"
+    },
+    "promo": {
+        "new_app": "새로운 앱을 만나 보세요: {name}",
+        "open": "Play에서 열기",
+        "close": "닫기"
+    },
+    "themes": {
+        "title": "색상 테마",
+        "offer_title": "{name} 테마 잠금 해제",
+        "offer_body": "짧은 광고를 끝까지 보면 {name} 테마를 계속 사용할 수 있어요.",
+        "watch": "광고 보기",
+        "not_now": "나중에",
+        "unlocked": "{name} 테마 잠금 해제 완료",
+        "not_completed": "광고를 끝까지 보지 않아 테마가 잠금 해제되지 않았어요.",
+        "green": "초록",
+        "ocean": "바다",
+        "sunset": "노을",
+        "violet": "보라",
+        "rose": "장미"
+    },
+    "poll": {
+        "question": "다음에는 무엇을 추가할까요? 투표하기",
+        "other": "다른 의견 쓰기",
+        "thanks": "투표해 주셔서 감사해요!"
+    }
+}

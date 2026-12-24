@@ -1,0 +1,14 @@
+Máy tính đơn giản cho các phép tính hằng ngày. Phím lớn, số dễ đọc và kết quả hiện ngay khi bạn nhập.
+
+TÍNH NĂNG
+• Phép tính cơ bản, dấu ngoặc và phần trăm: 200 + 5% = 210
+• Phím khoa học: √, x², xʸ, 1/x và π
+• Kết quả hiện ngay khi bạn nhập
+• Lịch sử 100 phép tính gần nhất: chạm để dùng lại, nhấn giữ để sao chép
+• Chế độ sáng và tối, cùng các chủ đề màu
+• Số hiển thị theo định dạng khu vực của bạn
+• Tùy chọn rung khi nhấn phím
+• Tính toán không cần Internet
+
+QUẢNG CÁO VÀ GIAO DỊCH MUA
+Không có quảng cáo làm gián đoạn phép tính của bạn. Quảng cáo chỉ hiện khi bạn chọn xem để mở khóa thêm một chủ đề màu. Bạn có thể ủng hộ dự án bằng một giao dịch mua tùy chọn.

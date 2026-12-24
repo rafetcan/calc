@@ -25,7 +25,11 @@ import '../../../core/services/key_vibration_service.dart';
 import '../../../core/di/locator.dart';
 
 class CalculatorView extends StatefulWidget {
-  const CalculatorView({super.key});
+  const CalculatorView({super.key, this.route});
+
+  /// Uygulama kısayolundan gelen adres (`calc://history` gibi). İşlenince
+  /// `null` yapılır; uygulama açıkken gelen kısayol da buradan bildirilir.
+  final ValueNotifier<String?>? route;
 
   @override
   State<CalculatorView> createState() => _CalculatorViewState();
@@ -67,7 +71,49 @@ class _CalculatorViewState extends State<CalculatorView> {
   void initState() {
     super.initState();
     _refreshAdPrivacy();
+    widget.route?.addListener(_onRoute);
+    WidgetsBinding.instance.addPostFrameCallback((_) => _onRoute());
   }
+
+  /// Yalnızca bilinen kısayollar açılır; başka her adres yok sayılır.
+  void _onRoute() {
+    final route = widget.route?.value;
+    if (route == null || !mounted) return;
+    widget.route!.value = null;
+    final open = switch (route) {
+      'calc://history' => _openHistory,
+      'calc://feedback' => _openFeedback,
+      _ => null,
+    };
+    if (open == null) return;
+    // Açık pencerelerin üstüne binmesin.
+    Navigator.of(context).popUntil((r) => r.isFirst);
+    open();
+  }
+
+  Future<void> _openHistory() async {
+    final result = await Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (context) => HistoryView(
+          historyService: context.read<HistoryService>(),
+        ),
+      ),
+    );
+    if (!mounted) return;
+    if (result != null && result is CalculationHistory) {
+      _expression = result.expression;
+      _resultShown = false;
+      _showTyping();
+    }
+  }
+
+  Future<void> _openFeedback() => showDialog<void>(
+        context: context,
+        builder: (context) => FeedbackDialog(
+          feedbackService: context.read<FeedbackService>(),
+        ),
+      );
 
   Future<void> _refreshAdPrivacy() async {
     if (!getIt.isRegistered<AdService>()) return;
@@ -79,6 +125,7 @@ class _CalculatorViewState extends State<CalculatorView> {
 
   @override
   void dispose() {
+    widget.route?.removeListener(_onRoute);
     _displayNotifier.dispose();
     super.dispose();
   }
@@ -402,22 +449,7 @@ class _CalculatorViewState extends State<CalculatorView> {
           IconButton(
             icon: const Icon(Icons.history),
             tooltip: 'app.history'.tr(),
-            onPressed: () async {
-              final result = await Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => HistoryView(
-                    historyService: context.read<HistoryService>(),
-                  ),
-                ),
-              );
-              if (!mounted) return;
-              if (result != null && result is CalculationHistory) {
-                _expression = result.expression;
-                _resultShown = false;
-                _showTyping();
-              }
-            },
+            onPressed: _openHistory,
           ),
           Builder(
             builder: (context) {
@@ -469,12 +501,7 @@ class _CalculatorViewState extends State<CalculatorView> {
               } else if (value == 'ad_privacy') {
                 getIt.get<AdService>().showPrivacyOptions();
               } else if (value == 'feedback') {
-                showDialog<void>(
-                  context: context,
-                  builder: (context) => FeedbackDialog(
-                    feedbackService: context.read<FeedbackService>(),
-                  ),
-                );
+                _openFeedback();
               }
             },
             itemBuilder: (context) => [
@@ -508,9 +535,14 @@ class _CalculatorViewState extends State<CalculatorView> {
                             : Icons.dark_mode,
                       ),
                       const SizedBox(width: 12),
-                      Text(themeService.isDarkMode
-                          ? 'theme.light'.tr()
-                          : 'theme.dark'.tr()),
+                      Flexible(
+                        child: Text(
+                          themeService.isDarkMode
+                              ? 'theme.light'.tr()
+                              : 'theme.dark'.tr(),
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                      ),
                     ],
                   ),
                 ),
@@ -562,7 +594,12 @@ class _CalculatorViewState extends State<CalculatorView> {
                       color: Theme.of(context).colorScheme.onSurface,
                     ),
                     const SizedBox(width: 12),
-                    Text('feedback.title'.tr()),
+                    Flexible(
+                      child: Text(
+                        'feedback.title'.tr(),
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                    ),
                   ],
                 ),
               ),
@@ -620,7 +657,11 @@ class _CalculatorViewState extends State<CalculatorView> {
       body: SafeArea(
         child: Stack(
           children: [
-            _buildCalculator(),
+            // Rakamlar ve tuş takımı sağdan sola dillerde de soldan sağadır.
+            Directionality(
+              textDirection: ui.TextDirection.ltr,
+              child: _buildCalculator(),
+            ),
             // Üstte durur; tuşların yerini kaydırmaz.
             if (_poll != null)
               Align(

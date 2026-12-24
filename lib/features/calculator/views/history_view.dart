@@ -1,3 +1,4 @@
+import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
@@ -85,9 +86,10 @@ class _HistoryItem extends StatelessWidget {
   Widget build(BuildContext context) {
     final numbers = NumberDisplay.device();
     return ListTile(
-      title: Text(numbers.expression(item.expression)),
+      title: Text(_ltr(context, numbers.expression(item.expression))),
       subtitle: Text(
-        '${numbers.number(item.result)} • ${_formatDate(item.timestamp)}',
+        '${_ltr(context, numbers.number(item.result))}'
+        ' • ${_formatDate(context, item.timestamp)}',
         style: Theme.of(context).textTheme.bodySmall,
       ),
       trailing: IconButton(
@@ -110,8 +112,17 @@ class _HistoryItem extends StatelessWidget {
     );
   }
 
-  String _formatDate(DateTime date) {
-    final minute = date.minute.toString().padLeft(2, '0');
-    return '${date.day}/${date.month}/${date.year} ${date.hour}:$minute';
+  /// Arapça ve Urducada işlem ters sıralanmasın: 9-3, 3-9 gibi okunmamalı.
+  String _ltr(BuildContext context, String text) =>
+      Directionality.of(context) == ui.TextDirection.rtl
+          ? '\u2066$text\u2069'
+          : text;
+
+  /// Dile göre tarih; rakamlar ekranın geri kalanı gibi 0-9.
+  String _formatDate(BuildContext context, DateTime date) {
+    final language = Localizations.localeOf(context).languageCode;
+    final day = DateFormat.yMd(language)..useNativeDigits = false;
+    final time = DateFormat.Hm(language)..useNativeDigits = false;
+    return '${day.format(date)} ${time.format(date)}';
   }
 }

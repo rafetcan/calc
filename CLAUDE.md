@@ -9,8 +9,11 @@ Flutter hesap makinesi, yalnızca Android olarak Google Play'de yayında (AkideS
 - Yüzde: `a+b%` ve `a-b%` soldaki sayının yüzdesidir (`200+5%` = 210); başka her yerde `b%` = b/100.
 - Bilimsel işaretler iç ifadede de aynıdır: önek `√`, sabit `π`, sonek `²` ve `⁻¹` (1/x, iki karakter, tek tuşla silinir), üs `^` (sağdan birleşir). `-3²` = -9; ama negatif **sonuçtan** sonra x² basılınca sonuç paranteze alınır.
 - Aylık soru (`features/poll`): soru Remote Config `calc_poll` JSON'undan gelir, boşsa görünmez. Oy `calculator_feedback`'e `[anket <id>] <seçenek>` mesajıyla yazılır. Denemek için debug build'de `--dart-define=POLL_TEST=true` (canlı Firestore'a yazmaz). Aylık rutin ve `id` kuralı PLAN.md'de ("Aylık soru rutini").
+- Uygulama kısayolları (`shortcuts.xml`, `calc://history|feedback`): `MainActivity` → kanal → `CalculatorView.route`. Manifest'te `calc://` için filtre bilerek yok (web'den açılamasın) ve `flutter_deeplinking_enabled` kapalıdır; açılırsa ikinci bir hesap ekranı çıkar.
+- Ara değerler yuvarlanmaz, yalnızca sonuç yuvarlanır (`1/3*3` = 1).
 - Ekran iki satırlıdır: yazarken ifade + altında canlı sonuç, `=` sonrası üstte ifade + sonuç (`Key('display')` büyük satır, `Key('display_secondary')` küçük satır).
-- Metinler `easy_localization`: `assets/translations/{tr,en,es,zh,hi}.json`. Yeni her metin **5 dosyaya da** eklenir, kodda `.tr()` kullanılır.
+- Metinler `easy_localization`: `assets/translations/*.json`, **20 dil** (liste `lib/core/localization/app_locales.dart`; `zh` Basitleştirilmiş, `zh-Hant` Geleneksel, `pt` Brezilya). Yeni her metin **20 dosyaya da** eklenir, kodda `.tr()` kullanılır (`test/localization_test.dart` eksiği yakalar). Dil eklenince `locales_config.xml` ve `values-*/strings.xml` de güncellenir. Üslup ve terimler `l10n/` içinde.
+- Arapça/Urducada arayüz sağdan sola, tuş takımı ve işlemler her zaman soldan sağadır; rakamlar her dilde 0-9.
 - Ödüllü reklam (`AdService`): kalp önce ödülü söyleyen onay penceresini açar, reklam yalnızca kabul edilince yüklenir; reklam sonuna kadar izlenirse renk teması kalıcı olarak açılır (`ThemeService`, `core/theme/color_themes.dart`). **AdMob politikası:** ödülsüz, onaysız ya da "reklam izleyerek destek ol" dilinde reklam gösterilmez. Satın alma penceresi menüden açılır. Reklamdan önce UMP onayı `AdService._prepare` içinde, kullanıcı reklamı kabul ettiğinde alınır (açılışta değil); AB'de form çıkması için AdMob'da GDPR mesajı yayınlanmış olmalı. Debug'da AB'yi denemek: `--dart-define=UMP_TEST_DEVICE_ID=<hashed id>`. Web/masaüstü için `*_stub.dart` dosyaları bozulmamalı.
 
 ## Geri bildirim ve Firestore
@@ -32,6 +35,11 @@ flutter emulators --launch Medium_Phone_API_36.1
 ## Sürüm
 - Play yüklemesi için `pubspec.yaml` `version` (ad+kod) her yüklemede artar; aynı `versionCode` reddedilir. Sürümle birlikte `CHANGELOG.md`'ye kayıt eklenir.
 - Gradle, AGP ve Kotlin sürümleri Flutter'ın minimumuna bağlıdır; Flutter güncellenince build hata verirse `android/settings.gradle.kts` ve `gradle-wrapper.properties` kontrol edilir.
+
+## Mağaza sayfası
+- Metinler tek kaynaktan: `store/metinler.py` (21 mağaza kodu; zh-HK, zh-TW ile aynı). Çalışınca `store/<kod>/*.txt` yazılır ve sınırlar denetlenir. Görseller: `python store/araclar/uret.py <ham görüntü klasörü> phone|tablet|feature`.
+- `store/araclar/play-gir.ps1` Play'e girer ama incelemeye göndermez; parametresiz çalışınca yalnızca doğrular. Kullanıcı Console'dan yayınlar. Eski sayfa: `store/_yedek-play-2026-12-22/`.
+- "Reklamsız" ve "satın alma yok" yazılmaz (isteğe bağlı ödüllü reklam ve destek satın alması var). Kısa açıklama "Hesap yaparken reklam yok" diye başlar (doğru: reklam yalnızca tema için, kullanıcı isteyince çıkar). Başlık değişikliği önce kullanıcıya sorulur.
 
 ## Diğer
 - `site/` tanıtım sayfasıdır (`index.html` + `assets/`, 5 dil). `web/index.html` Flutter web'e aittir, ona dokunma.

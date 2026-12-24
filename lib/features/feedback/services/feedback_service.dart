@@ -66,12 +66,33 @@ class FeedbackService {
       timestamp: DateTime.now(),
     );
 
-    await _firestore
+    final write = _firestore
         .collection('calculator_feedback')
         .doc(feedback.id)
         .set(feedback.toMap());
+    try {
+      await sentOrQueued(write);
+    } on FeedbackQueuedException {
+      _lastFeedbackTime = DateTime.now();
+      rethrow;
+    }
     _lastFeedbackTime = DateTime.now();
   }
+
+  /// İnternet yokken Firestore yazmayı cihazda sıraya alır ve [write]
+  /// bağlantı gelene kadar bitmez. Bu sürede yanıt gelmezse
+  /// [FeedbackQueuedException] atılır; form sonsuza dek beklemez.
+  static Future<void> sentOrQueued(
+    Future<void> write, {
+    Duration timeout = const Duration(seconds: 8),
+  }) =>
+      write.timeout(timeout,
+          onTimeout: () => throw const FeedbackQueuedException());
+}
+
+/// Sunucu henüz yanıt vermedi; mesaj sırada, bağlantı gelince gönderilir.
+class FeedbackQueuedException implements Exception {
+  const FeedbackQueuedException();
 }
 
 /// Son gönderimden bu yana 1 dakika geçmeden yeniden gönderilmeye çalışıldı.

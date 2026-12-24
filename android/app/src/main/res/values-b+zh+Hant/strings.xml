@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">計算機</string>
+    <string name="shortcut_calculator">計算機</string>
+    <string name="shortcut_calculator_long">開啟計算機</string>
+    <string name="shortcut_history">歷史記錄</string>
+    <string name="shortcut_history_long">查看計算記錄</string>
+    <string name="shortcut_feedback">意見回饋</string>
+    <string name="shortcut_feedback_long">傳送意見回饋</string>
+</resources>

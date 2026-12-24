@@ -1,0 +1,83 @@
+{
+    "app": {
+        "title": "Máy tính",
+        "settings": "Cài đặt",
+        "history": "Lịch sử"
+    },
+    "calculator": {
+        "error": "Lỗi"
+    },
+    "settings": {
+        "vibration": "Rung khi nhấn phím"
+    },
+    "history": {
+        "clear_confirm": "Xóa toàn bộ lịch sử? Bạn không thể hoàn tác thao tác này.",
+        "clear": "Xóa lịch sử",
+        "empty": "Chưa có lịch sử"
+    },
+    "feedback": {
+        "title": "Góp ý",
+        "rate_on_play": "Đánh giá trên Google Play",
+        "type": {
+            "bug": "Báo lỗi",
+            "feature": "Đề xuất tính năng",
+            "other": "Khác"
+        },
+        "message": "Nội dung",
+        "submit": "Gửi",
+        "success": "Cảm ơn bạn đã góp ý!",
+        "queued": "Bạn đang ngoại tuyến. Tin nhắn sẽ được gửi khi có mạng trở lại",
+        "error": {
+            "message_required": "Vui lòng nhập nội dung",
+            "wait": "Vui lòng thử lại sau một phút",
+            "send_failed": "Không gửi được. Hãy kiểm tra kết nối mạng rồi thử lại"
+        }
+    },
+    "common": {
+        "privacy": "Chính sách quyền riêng tư",
+        "delete": "Xóa",
+        "locked": "Đã khóa",
+        "ad_privacy": "Tùy chọn quyền riêng tư về quảng cáo",
+        "copied": "Đã sao chép",
+        "cancel": "Hủy"
+    },
+    "theme": {
+        "light": "Giao diện sáng",
+        "dark": "Giao diện tối"
+    },
+    "support": {
+        "thank_you": "Cảm ơn bạn đã ủng hộ!",
+        "purchase_error": "Không thể hoàn tất giao dịch mua. Vui lòng thử lại sau",
+        "ad_error": "Không tải được quảng cáo. Vui lòng thử lại sau.",
+        "akidesoft_apps": "Ứng dụng AkideSoft",
+        "app_stories": "Truyện kể và cổ tích",
+        "other_apps": "Ứng dụng khác",
+        "support_section": "Ủng hộ",
+        "support_project": "Ủng hộ dự án",
+        "already_supported": "Bạn đã ủng hộ dự án. Cảm ơn bạn!"
+    },
+    "promo": {
+        "new_app": "Khám phá ứng dụng mới của chúng tôi: {name}",
+        "open": "Mở trong Play",
+        "close": "Đóng"
+    },
+    "themes": {
+        "title": "Chủ đề màu",
+        "offer_title": "Mở khóa chủ đề {name}",
+        "offer_body": "Xem hết một quảng cáo ngắn để mở khóa vĩnh viễn chủ đề {name}.",
+        "watch": "Xem quảng cáo",
+        "not_now": "Để sau",
+        "unlocked": "Đã mở khóa chủ đề {name}",
+        "not_completed": "Chưa mở khóa chủ đề: quảng cáo chưa được xem hết.",
+        "green": "Xanh lá",
+        "ocean": "Đại dương",
+        "sunset": "Hoàng hôn",
+        "violet": "Tím",
+        "rose": "Hoa hồng"
+    },
+    "poll": {
+        "question": "Nên thêm gì tiếp theo? Hãy bình chọn",
+        "other": "Đề xuất ý khác",
+        "thanks": "Cảm ơn, đã ghi nhận bình chọn của bạn!"
+    }
+}

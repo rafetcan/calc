@@ -1,0 +1,83 @@
+{
+    "app": {
+        "title": "Calcolatrice",
+        "settings": "Impostazioni",
+        "history": "Cronologia"
+    },
+    "calculator": {
+        "error": "Errore"
+    },
+    "settings": {
+        "vibration": "Vibrazione dei tasti"
+    },
+    "history": {
+        "clear_confirm": "Eliminare tutta la cronologia? L’operazione non può essere annullata.",
+        "clear": "Cancella cronologia",
+        "empty": "La cronologia è vuota"
+    },
+    "feedback": {
+        "title": "Feedback",
+        "rate_on_play": "Valuta su Google Play",
+        "type": {
+            "bug": "Segnala un errore",
+            "feature": "Proponi una funzione",
+            "other": "Altro"
+        },
+        "message": "Messaggio",
+        "submit": "Invia",
+        "success": "Grazie per il tuo feedback!",
+        "queued": "Sei offline. Il messaggio verrà inviato quando tornerà la connessione",
+        "error": {
+            "message_required": "Inserisci un messaggio",
+            "wait": "Riprova tra un minuto",
+            "send_failed": "Invio non riuscito. Controlla la connessione a Internet e riprova"
+        }
+    },
+    "common": {
+        "privacy": "Informativa sulla privacy",
+        "delete": "Elimina",
+        "locked": "Bloccato",
+        "ad_privacy": "Opzioni di privacy degli annunci",
+        "copied": "Copiato",
+        "cancel": "Annulla"
+    },
+    "theme": {
+        "light": "Tema chiaro",
+        "dark": "Tema scuro"
+    },
+    "support": {
+        "thank_you": "Grazie per il tuo sostegno!",
+        "purchase_error": "Impossibile completare l’acquisto. Riprova più tardi",
+        "ad_error": "Impossibile caricare l’annuncio. Riprova più tardi.",
+        "akidesoft_apps": "App di AkideSoft",
+        "app_stories": "Storie e fiabe",
+        "other_apps": "Altre app",
+        "support_section": "Sostegno",
+        "support_project": "Sostieni il progetto",
+        "already_supported": "Hai già sostenuto il progetto. Grazie!"
+    },
+    "promo": {
+        "new_app": "Scopri la nostra nuova app: {name}",
+        "open": "Apri in Play",
+        "close": "Chiudi"
+    },
+    "themes": {
+        "title": "Temi colore",
+        "offer_title": "Sblocca il tema {name}",
+        "offer_body": "Guarda un breve annuncio fino alla fine per sbloccare per sempre il tema {name}.",
+        "watch": "Guarda l’annuncio",
+        "not_now": "Non ora",
+        "unlocked": "Tema {name} sbloccato",
+        "not_completed": "Tema non sbloccato: l’annuncio non è stato visto fino alla fine.",
+        "green": "Verde",
+        "ocean": "Oceano",
+        "sunset": "Tramonto",
+        "violet": "Viola",
+        "rose": "Rosa"
+    },
+    "poll": {
+        "question": "Cosa aggiungiamo adesso? Vota",
+        "other": "Proponi qualcos’altro",
+        "thanks": "Grazie, il tuo voto è arrivato!"
+    }
+}

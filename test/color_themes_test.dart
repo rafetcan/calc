@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:calc/core/localization/app_locales.dart';
 import 'package:calc/core/di/locator.dart';
 import 'package:calc/core/services/theme_service.dart';
 import 'package:calc/core/theme/app_theme.dart';
@@ -108,8 +109,8 @@ void main() {
     }
   });
 
-  test('tema metinleri 5 dilde var, destek için reklam metni yok', () {
-    for (final lang in ['tr', 'en', 'es', 'zh', 'hi']) {
+  test('tema metinleri 20 dilde var, destek için reklam metni yok', () {
+    for (final lang in AppLocales.supported.map((l) => l.toLanguageTag())) {
       final json = jsonDecode(
         File('assets/translations/$lang.json').readAsStringSync(),
       ) as Map<String, dynamic>;
